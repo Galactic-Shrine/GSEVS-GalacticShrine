@@ -1,8 +1,18 @@
-# Historique des changements
+# Historique des changements · GalacticShrine
 
-## Non publié
+[English](CHANGELOG.md) · **Français**
 
-- Recentrage de la bibliothèque sur les services communs. HTTP, le terminal et les identifiants ont des destinations distinctes ; les retraits proposés restent à valider.
+## À venir
+
+## 2026-12-22 · Mise à jour des sources (1.5.0.167)
+
+Mise à jour des sources sur GitHub : [c6a85f17c452](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine/commit/c6a85f17c45235c6b493c0ba77430356eabce7ea). Ce n’est pas une release GitHub.
+
+### Modifié
+
+- Recentrage de la bibliothèque sur les services communs ; le code propre à HTTP, au terminal et aux identifiants a été séparé du socle.
+- Remplace la ressource chinoise générique par le chinois simplifié et le chinois traditionnel.
+- Regroupe la suite xUnit avec sa bibliothèque sous Tests, dans un projet séparé qui n’entre pas dans la DLL de production.
 
 ## Historique conservé
 

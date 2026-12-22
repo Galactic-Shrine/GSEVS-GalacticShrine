@@ -1,8 +1,18 @@
-# Changelog
+# Changelog · GalacticShrine
+
+**English** · [Français](CHANGELOG.fr.md)
 
 ## Unreleased
 
-- Reorganize the shared library around core facilities. HTTP, terminal, and identifier code has separate module destinations; proposed removals from this repository require review.
+## 2026-12-22 · Source update (1.5.0.167)
+
+Source update on GitHub: [c6a85f17c452](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine/commit/c6a85f17c45235c6b493c0ba77430356eabce7ea). This is not a GitHub release.
+
+### Changed
+
+- Reorganize the library around shared services; separate HTTP, terminal, and identifier-specific code from the core.
+- Replace the generic Chinese resource with Simplified and Traditional Chinese resources.
+- Keep the xUnit suite with its library under Tests, as a separate project excluded from the production assembly.
 
 ## Preserved history
 
