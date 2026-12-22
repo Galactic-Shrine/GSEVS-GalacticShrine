@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="utf-8"?>
-<root>
+﻿<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
   <!-- 
     Microsoft ResX Schema 
     
@@ -59,52 +59,52 @@
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -117,154 +117,91 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="FichierTermineInvalide" xml:space="preserve">
-    <value>I nomi dei file non possono essere completati da un carattere di separazione del percorso.!</value>
+  <data name="NomFichierTerminaisonInvalide" xml:space="preserve">
+    <value>I nomi dei file non possono essere completati da un carattere di separazione del percorso.</value>
   </data>
-  <data name="RepertoiresSeparateursInvalides" xml:space="preserve">
-    <value>Il frammento di percorso "{0}" contiene separatori di directory non validi.!</value>
+  <data name="SeparateursRepertoireInvalides" xml:space="preserve">
+    <value>Il frammento di percorso "{0}" contiene separatori di directory non validi.</value>
   </data>
-  <data name="ConsoleEstTropPetite" xml:space="preserve">
-    <value>Ah i miei occhi! Perché questa consolle è troppo piccola?!</value>
-  </data>
-  <data name="FichierGspInvalide" xml:space="preserve">
-    <value>File non valido</value>
-  </data>
-  <data name="INFO" xml:space="preserve">
+  <data name="Info" xml:space="preserve">
     <value>Informazioni</value>
   </data>
-  <data name="SUCCES" xml:space="preserve">
+  <data name="Succes" xml:space="preserve">
     <value>SUCCESSO</value>
   </data>
-  <data name="ERREUR" xml:space="preserve">
+  <data name="Erreur" xml:space="preserve">
     <value>ERRORE</value>
   </data>
-  <data name="AVERTISSEMENT" xml:space="preserve">
+  <data name="Avertissement" xml:space="preserve">
     <value>AVVERTIMENTO</value>
   </data>
-  <data name="TailleDeCleInvalide" xml:space="preserve">
-    <value>La lunghezza della chiave di crittografia non è valida. La chiave di cifratura deve essere di 32 byte.!</value>
+  <data name="CheminVide" xml:space="preserve">
+    <value>Il percorso non può essere vuoto.</value>
   </data>
-  <data name="InitArchive" xml:space="preserve">
-    <value>Inizializzazione dell'archivio.!</value>
+  <data name="NomFichierVide" xml:space="preserve">
+    <value>Il nome del file non può essere vuoto.</value>
   </data>
-  <data name="CreationDArchive" xml:space="preserve">
-    <value>Creazione di un archivio a {0}...!</value>
-  </data>
-  <data name="FichierAjouteGsP" xml:space="preserve">
-    <value>File aggiunto: {0} (dimensione originale: {1} byte).!</value>
-  </data>
-  <data name="CreationDArchiveTerminee" xml:space="preserve">
-    <value>Creazione dell'archivio completata.!</value>
-  </data>
-  <data name="ExtractionDArchive" xml:space="preserve">
-    <value>Estrazione dell'archivio di {0}...!</value>
-  </data>
-  <data name="SignatureDArchiveInvalide" xml:space="preserve">
-    <value>Firma archivio non valida.!</value>
-  </data>
-  <data name="VersionGsPNonSupportee" xml:space="preserve">
-    <value>Versione GsP non supportata: {0}.!</value>
-  </data>
-  <data name="ErreurGsPDeSomme" xml:space="preserve">
-    <value>Errore checksum per file {0}. L'estrazione è stata interrotta.!</value>
-  </data>
-  <data name="NonConcordanceDeLaSommeDeControle" xml:space="preserve">
-    <value>Non concordanza del checksum.!</value>
-  </data>
-  <data name="FichierExtrait" xml:space="preserve">
-    <value>File estratto: {0}.!</value>
-  </data>
-  <data name="ExtractionTerminee" xml:space="preserve">
-    <value>Extraction complete!</value>
-  </data>
-  <data name="ListeDesFichiersDansLArchive" xml:space="preserve">
-    <value>Elenco dei file nell'archivio {0}...!</value>
-  </data>
-  <data name="FichierTrouve" xml:space="preserve">
-    <value>File trovato:</value>
-  </data>
-  <data name="LeCheminNePeutPasEtreVide" xml:space="preserve">
-    <value>Il percorso non può essere vuoto.!</value>
-  </data>
-  <data name="LeNomDuFichierNePeutPasEtreVide" xml:space="preserve">
-    <value>Il nome del file non può essere vuoto.!</value>
-  </data>
-  <data name="LeMessageNePeutPasEtreVide" xml:space="preserve">
+  <data name="MessageVide" xml:space="preserve">
     <value>Il messaggio non può essere vuoto.</value>
   </data>
-  <data name="CheminOuNomDuJournalPasDefini" xml:space="preserve">
-    <value>Il percorso o il nome del file di registro non è definito.!</value>
+  <data name="JournalNonDefini" xml:space="preserve">
+    <value>Il percorso o il nome del file di registro non è definito.</value>
   </data>
-  <data name="AlgorithmeHachageNonImplemente" xml:space="preserve">
-    <value>Non ha implementato l'algoritmo hash.</value>
+  <data name="AccesRessourceNonAutorise" xml:space="preserve">
+    <value>Accesso non autorizzato alla risorsa richiesta.</value>
   </data>
-  <data name="LeParametreNePeutPasEtreVide" xml:space="preserve">
-    <value>Il parametro `{0}` non può essere vuoto.!</value>
+  <data name="ArgumentInvalide" xml:space="preserve">
+    <value>L'argomento fornito non è valido.</value>
   </data>
-  <data name="ServeurEnLigne" xml:space="preserve">
-    <value>Il server è online.!</value>
+  <data name="ArgumentHorsLimites" xml:space="preserve">
+    <value>L'argomento è fuori dai limiti consentiti.</value>
   </data>
-  <data name="ServeurHorsLigne" xml:space="preserve">
-    <value>Il server è offline.!</value>
+  <data name="LibelleArgument" xml:space="preserve">
+    <value>L'argomento</value>
   </data>
-  <data name="ErreurConnexionServeur" xml:space="preserve">
-    <value>Errore di connessione con il server</value>
+  <data name="ArgumentNomme" xml:space="preserve">
+    <value>L'argomento "{0}"</value>
   </data>
-  <data name="MessageExceptionAccesNonAutoriseALaRessourceDemandee" xml:space="preserve">
-    <value>Accesso non autorizzato alla risorsa richiesta.!</value>
+  <data name="ParametreHorsLimitesAvecBornes" xml:space="preserve">
+    <value>{0} ha un valore fuori limite. Valore attuale: '{1}'. Limiti consentiti: [{2}; {3}].</value>
   </data>
-  <data name="MessageExceptionArgumentFourniEstInvalide" xml:space="preserve">
-    <value>L'argomento fornito non è valido.!</value>
+  <data name="ParametreHorsLimites" xml:space="preserve">
+    <value>{0} ha un valore al di fuori dei limiti consentiti. Valore attuale: '{1}'.</value>
   </data>
-  <data name="MessageExceptionArgumentEstHorsDesLimitesAutorisees" xml:space="preserve">
-    <value>L'argomento è fuori dai limiti consentiti.!</value>
+  <data name="ParametreNonPrisEnCharge" xml:space="preserve">
+    <value>{0} ha un valore non supportato. Valore attuale: '{1}'.</value>
   </data>
-  <data name="LArgument" xml:space="preserve">
-    <value>L'argomento!</value>
+  <data name="ParametreNonPrisEnChargeAvecValeursAutorisees" xml:space="preserve">
+    <value>{0} ha un valore non supportato. Valore attuale: '{1}'. Valori consentiti: {2}.</value>
   </data>
-  <data name="MessageExceptionLArgumentAvecVars" xml:space="preserve">
-    <value>L'argomento "{0}"!</value>
+  <data name="CheminTropLong" xml:space="preserve">
+    <value>Il percorso specificato è troppo lungo.</value>
   </data>
-  <data name="MessageExceptionParamsPossedeUneValeurHorsLimitesValeurActuelleLimitesAutoriseesAvecVars" xml:space="preserve">
-    <value>{0} ha un valore fuori limite. Valore attuale: '{1}'. Limiti consentiti: [{2}; {3}].!</value>
+  <data name="ErreurGalacticShrine" xml:space="preserve">
+    <value>Si è verificato un errore Galactic-Shrine.</value>
   </data>
-  <data name="MessageExceptionParamsPossedeUneValeurHorsDesLimitesAutoriseesValeurActuelleAvecVars" xml:space="preserve">
-    <value>{0} ha un valore al di fuori dei limiti consentiti. Valore attuale: '{1}'.!</value>
+  <data name="FichierIntrouvable" xml:space="preserve">
+    <value>Il file non è stato trovato.</value>
   </data>
-  <data name="MessageExceptionParamsPossedeUneValeurNonPriseEnChargeValeurActuelleAvecVars" xml:space="preserve">
-    <value>{0} ha un valore non supportato. Valore attuale: '{1}'.!</value>
+  <data name="FormatInvalide" xml:space="preserve">
+    <value>Il formato fornito non è valido.</value>
   </data>
-  <data name="MessageExceptionParamsPossedeUneValeurNonPriseEnChargeValeurActuelleValeursAutoriseesAvecVars" xml:space="preserve">
-    <value>{0} ha un valore non supportato. Valore attuale: '{1}'. Valori consentiti: {2}.!</value>
+  <data name="FonctionnaliteNonPriseEnCharge" xml:space="preserve">
+    <value>Questa funzionalità non è supportata.</value>
   </data>
-  <data name="MessageExceptionLeCheminSpecifieEstTropLong" xml:space="preserve">
-    <value>Il percorso specificato è troppo lungo.!</value>
+  <data name="OperationInvalide" xml:space="preserve">
+    <value>L'operazione richiesta non è valida.</value>
   </data>
-  <data name="MessageExceptionUneErreurDeCryptageSEstProduite" xml:space="preserve">
-    <value>Si è verificato un errore di crittografia.!</value>
+  <data name="ValidationEchouee" xml:space="preserve">
+    <value>La convalida non è riuscita.</value>
   </data>
-  <data name="MessageExceptionUneErreurGalacticShrineSEstProduite" xml:space="preserve">
-    <value>Si è verificato un errore Galactic-Shrine.!</value>
+  <data name="NomVariableEnvironnementVide" xml:space="preserve">
+    <value>Il nome della variabile d'ambiente non può essere vuoto.</value>
   </data>
-  <data name="MessageExceptionLeFichierEstIntrouvable" xml:space="preserve">
-    <value>Il file non è stato trovato.!</value>
+  <data name="ArgumentNul" xml:space="preserve">
+    <value>L'argomento fornito non può essere null.</value>
   </data>
-  <data name="MessageExceptionLeFormatFourniEstInvalide" xml:space="preserve">
-    <value>Il formato fornito non è valido.!</value>
-  </data>
-  <data name="MessageExceptionCetteFonctionnaliteNEstPasSupportee" xml:space="preserve">
-    <value>Questa funzionalità non è supportata.!</value>
-  </data>
-  <data name="MessageExceptionLOperationDemandeeNEstPasValide" xml:space="preserve">
-    <value>L'operazione richiesta non è valida.!</value>
-  </data>
-  <data name="MessageExceptionLaValidationAEchoue" xml:space="preserve">
-    <value>La convalida non è riuscita</value>
-  </data>
-  <data name="MessageExceptionLeFormatDuGsIdEstInvalide" xml:space="preserve">
-    <value>Il formato del GsId non è valido.!</value>
-  </data>
-  <data name="LeNomDeLaVariableDEnvironnementNePeutPasEtreVide" xml:space="preserve">
-    <value>Il nome della variabile d'ambiente non può essere vuoto.!</value>
+  <data name="CleIntrouvable" xml:space="preserve">
+    <value>La chiave richiesta non è stata trovata.</value>
   </data>
 </root>

@@ -309,7 +309,7 @@ namespace GalacticShrine.Systeme {
 
 			if(string.IsNullOrWhiteSpace(Nom)) {
 
-				throw new GsArgumentException(Resources.LeNomDeLaVariableDEnvironnementNePeutPasEtreVide, nameof(Nom));
+				throw new GsArgumentException(Resources.NomVariableEnvironnementVide, nameof(Nom));
 			}
 		}
 	}

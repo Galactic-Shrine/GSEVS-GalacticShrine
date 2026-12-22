@@ -16,9 +16,7 @@
 #nullable enable
 using System;
 using System.Runtime.Serialization;
-
 using GalacticShrine.Properties;
-using GalacticShrine.Terminal;
 
 namespace GalacticShrine.Exceptions {
 
@@ -37,7 +35,7 @@ namespace GalacticShrine.Exceptions {
 		 *   [EN] Default exception message.
 		 * </summary>
 		 **/
-		private static readonly string MessageParDefaut = Resources.MessageExceptionArgumentEstHorsDesLimitesAutorisees;
+		private static readonly string MessageParDefaut = Resources.ArgumentHorsLimites;
 
 		/**
 		 * <summary>
@@ -263,6 +261,7 @@ namespace GalacticShrine.Exceptions {
 			this.LimiteMinimale = Info.GetValue(nameof(LimiteMinimale), typeof(object));
 			this.LimiteMaximale = Info.GetValue(nameof(LimiteMaximale), typeof(object));
 		}
+#pragma warning restore SYSLIB0051
 
 		/**
 		 * <summary>
@@ -278,6 +277,7 @@ namespace GalacticShrine.Exceptions {
 		 *   [EN] Streaming context.
 		 * </param>
 		 **/
+		[Obsolete("Formatter-based serialization is obsolete and should not be used.",	DiagnosticId = "SYSLIB0051",	UrlFormat = "https://aka.ms/dotnet-warnings/{0}")]
 		public override void GetObjectData(SerializationInfo Info, StreamingContext Contexte) {
 
 			if(Info is null) {
@@ -290,7 +290,6 @@ namespace GalacticShrine.Exceptions {
 
 			base.GetObjectData(Info, Contexte);
 		}
-#pragma warning restore SYSLIB0051
 
 		/**
 		 * <summary>
@@ -330,12 +329,12 @@ namespace GalacticShrine.Exceptions {
 		 **/
 		private static string CreerMessage(string? NomArgument, object? ValeurActuelle, object? LimiteMinimale, object? LimiteMaximale) {
 
-			var Nom = string.IsNullOrWhiteSpace(NomArgument) ? Resources.LArgument : string.Format(Resources.MessageExceptionLArgumentAvecVars, NomArgument);
+			var Nom = string.IsNullOrWhiteSpace(NomArgument) ? Resources.LibelleArgument : string.Format(Resources.ArgumentNomme, NomArgument);
 
 			if(LimiteMinimale is not null && LimiteMaximale is not null) {
 
 				return string.Format(
-					Resources.MessageExceptionParamsPossedeUneValeurHorsLimitesValeurActuelleLimitesAutoriseesAvecVars, 
+					Resources.ParametreHorsLimitesAvecBornes, 
 					Nom, 
 					ValeurActuelle, 
 					LimiteMinimale,
@@ -343,7 +342,7 @@ namespace GalacticShrine.Exceptions {
 				);
 			}
 
-			return string.Format(Resources.MessageExceptionParamsPossedeUneValeurHorsDesLimitesAutoriseesValeurActuelleAvecVars, Nom, ValeurActuelle);
+			return string.Format(Resources.ParametreHorsLimites, Nom, ValeurActuelle);
 		}
 
 		/**
@@ -354,17 +353,17 @@ namespace GalacticShrine.Exceptions {
 		 **/
 		private static string CreerMessageAvecValeursAutorisees(string? NomArgument, object? ValeurActuelle, object?[] ValeursAutorisees) {
 
-			var Nom = string.IsNullOrWhiteSpace(NomArgument) ? Resources.LArgument : FormaterLeMessage(Resources.MessageExceptionLArgumentAvecVars, NomArgument);
+			var Nom = string.IsNullOrWhiteSpace(NomArgument) ? Resources.LibelleArgument : FormaterLeMessage(Resources.ArgumentNomme, NomArgument);
 
 			if(ValeursAutorisees.Length == 0) {
 
-				return string.Format(Resources.MessageExceptionParamsPossedeUneValeurNonPriseEnChargeValeurActuelleAvecVars, Nom, ValeurActuelle);
+				return string.Format(Resources.ParametreNonPrisEnCharge, Nom, ValeurActuelle);
 			}
 
 			var Valeurs = string.Join(", ", ValeursAutorisees);
 
 			return string.Format(
-				Resources.MessageExceptionParamsPossedeUneValeurNonPriseEnChargeValeurActuelleValeursAutoriseesAvecVars, 
+				Resources.ParametreNonPrisEnChargeAvecValeursAutorisees, 
 				Nom, 
 				ValeurActuelle, 
 				Valeurs

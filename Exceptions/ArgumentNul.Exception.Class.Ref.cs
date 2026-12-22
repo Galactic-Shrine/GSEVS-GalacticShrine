@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Copyright © 2017-2026, Galactic-Shrine - All Rights Reserved.
  * Copyright © 2017-2026, Galactic-Shrine - Tous droits réservés.
  * 
@@ -15,7 +15,6 @@
 
 #nullable enable
 using System;
-using System.Security.Cryptography;
 using System.Runtime.Serialization;
 using GalacticShrine.Properties;
 
@@ -23,12 +22,16 @@ namespace GalacticShrine.Exceptions {
 
 	/**
 	 * <summary>
-	 *   [FR] Exception de base pour les erreurs spécifiques au module GalacticShrine.Cryptage.
-	 *   [EN] Base exception type for GalacticShrine.Cryptage-specific errors.
+	 *   [FR] Exception levée lorsqu'un argument obligatoire reçoit une valeur nulle.
+	 *   [EN] Exception thrown when a required argument receives a null value.
 	 * </summary>
+	 * <remarks>
+	 *   [FR] Version localisée de <see cref="ArgumentNullException"/> avec conservation du nom du paramètre.
+	 *   [EN] Localized version of <see cref="ArgumentNullException"/> while preserving the parameter name.
+	 * </remarks>
 	 **/
 	[Serializable]
-	public class GsCryptageException : CryptographicException {
+	public class GsArgumentNulException : ArgumentNullException {
 
 		/**
 		 * <summary>
@@ -36,103 +39,99 @@ namespace GalacticShrine.Exceptions {
 		 *   [EN] Default exception message.
 		 * </summary>
 		 **/
-		private static readonly string  MessageParDefaut = Resources.MessageExceptionUneErreurDeCryptageSEstProduite;
+		private static readonly string MessageParDefaut = Resources.ArgumentNul;
 
 		/**
 		 * <summary>
-		 *   [FR] Initialise une nouvelle instance avec un message par défaut.
-		 *   [EN] Initializes a new instance with a default message.
+		 *   [FR] Obtient le nom du paramètre à l'origine de l'erreur.
+		 *   [EN] Gets the name of the parameter that caused the error.
 		 * </summary>
 		 **/
-		public GsCryptageException() : base(MessageParDefaut) {
+		public string? Parametre => ParamName;
+
+		/**
+		 * <summary>
+		 *   [FR] Crée une nouvelle instance avec un message par défaut.
+		 *   [EN] Creates a new instance with a default message.
+		 * </summary>
+		 **/
+		public GsArgumentNulException() : base(null, MessageParDefaut) {
 
 		}
 
 		/**
 		 * <summary>
-		 *   [FR] Initialise une nouvelle instance avec un message personnalisé.
-		 *   [EN] Initializes a new instance with a custom message.
+		 *   [FR] Crée une nouvelle instance avec le nom du paramètre nul.
+		 *   [EN] Creates a new instance with the name of the null parameter.
 		 * </summary>
+		 * <param name="NomArgument">
+		 *   [FR] Nom du paramètre à l'origine de l'erreur.
+		 *   [EN] Name of the parameter that caused the error.
+		 * </param>
+		 **/
+		public GsArgumentNulException(string? NomArgument) : base(NomArgument, MessageParDefaut) {
+
+		}
+
+		/**
+		 * <summary>
+		 *   [FR] Crée une nouvelle instance avec le nom du paramètre nul et un message personnalisé.
+		 *   [EN] Creates a new instance with the name of the null parameter and a custom message.
+		 * </summary>
+		 * <param name="NomArgument">
+		 *   [FR] Nom du paramètre à l'origine de l'erreur.
+		 *   [EN] Name of the parameter that caused the error.
+		 * </param>
 		 * <param name="Message">
 		 *   [FR] Message décrivant l'erreur.
 		 *   [EN] Message describing the error.
 		 * </param>
 		 **/
-		public GsCryptageException(string? Message) : base(NormaliserLeMessage(Message)) {
+		public GsArgumentNulException(string? NomArgument, string? Message) : base(NomArgument, NormaliserLeMessage(Message)) {
 
 		}
 
 		/**
 		 * <summary>
-		 *   [FR] Crée une nouvelle instance avec un message formaté via string.Format.
-		 *   [EN] Creates a new instance with a message formatted through string.Format.
+		 *   [FR] Crée une nouvelle instance avec le nom du paramètre nul et un message formaté via string.Format.
+		 *   [EN] Creates a new instance with the name of the null parameter and a message formatted through string.Format.
 		 * </summary>
+		 * <param name="NomArgument">
+		 *   [FR] Nom du paramètre à l'origine de l'erreur.
+		 *   [EN] Name of the parameter that caused the error.
+		 * </param>
 		 * <param name="Format">
-		 *   [FR] Format du message d'erreur.
-		 *   [EN] Error message format.
+		 *   [FR] Format du message décrivant l'erreur.
+		 *   [EN] Format of the message describing the error.
 		 * </param>
 		 * <param name="Arguments">
 		 *   [FR] Arguments injectés dans le format du message.
 		 *   [EN] Arguments injected into the message format.
 		 * </param>
 		 **/
-		public GsCryptageException(string? Format, params object?[] Arguments) : base(FormaterLeMessage(Format, Arguments)) {
+		public GsArgumentNulException(string? NomArgument, string? Format, params object?[] Arguments) : base(NomArgument, FormaterLeMessage(Format, Arguments)) {
 
 		}
 
 		/**
 		 * <summary>
-		 *   [FR] Initialise une nouvelle instance avec un message personnalisé et une exception interne.
-		 *   [EN] Initializes a new instance with a custom message and an inner exception.
+		 *   [FR] Constructeur de sérialisation pour la désérialisation de l'exception.
+		 *   [EN] Serialization constructor for exception deserialization.
 		 * </summary>
-		 * <param name="Message">
-		 *   [FR] Message décrivant l'erreur.
-		 *   [EN] Message describing the error.
+		 * <param name="Info">
+		 *   [FR] Données de sérialisation.
+		 *   [EN] Serialization data.
 		 * </param>
-		 * <param name="ExceptionInterne">
-		 *   [FR] Exception interne à l'origine de l'erreur.
-		 *   [EN] Inner exception that caused the error.
+		 * <param name="Contexte">
+		 *   [FR] Contexte de sérialisation.
+		 *   [EN] Streaming context.
 		 * </param>
-		 **/
-		public GsCryptageException(string? Message, Exception? ExceptionInterne) : base(NormaliserLeMessage(Message), ExceptionInterne) {
-
-		}
-
-		/**
-		 * <summary>
-		 *   [FR] Crée une nouvelle instance avec une exception interne et un message formaté via string.Format.
-		 *   [EN] Creates a new instance with an inner exception and a message formatted through string.Format.
-		 * </summary>
-		 * <param name="ExceptionInterne">
-		 *   [FR] Exception interne à l'origine de l'erreur.
-		 *   [EN] Inner exception that caused the error.
-		 * </param>
-		 * <param name="Format">
-		 *   [FR] Format du message d'erreur.
-		 *   [EN] Error message format.
-		 * </param>
-		 * <param name="Arguments">
-		 *   [FR] Arguments injectés dans le format du message.
-		 *   [EN] Arguments injected into the message format.
-		 * </param>
-		 **/
-		public GsCryptageException(Exception? ExceptionInterne, string? Format, params object?[] Arguments) 
-			: base(FormaterLeMessage(Format, Arguments), ExceptionInterne) {
-
-		}
-
-		/**
-		 * <summary>
-		 *   [FR] Constructeur de sérialisation pour permettre la désérialisation de l'exception.
-		 *   [EN] Serialization constructor to allow exception deserialization.
-		 * </summary>
 		 **/
 #pragma warning disable SYSLIB0051
-		protected GsCryptageException(SerializationInfo Info, StreamingContext Contexte) : base(Info, Contexte) {
+		protected GsArgumentNulException(SerializationInfo Info, StreamingContext Contexte) : base(Info, Contexte) {
 
 		}
 #pragma warning restore SYSLIB0051
-
 
 		/**
 		 * <summary>
@@ -163,7 +162,6 @@ namespace GalacticShrine.Exceptions {
 
 			return string.Format(Message, Arguments);
 		}
-
 
 		/**
 		 * <summary>

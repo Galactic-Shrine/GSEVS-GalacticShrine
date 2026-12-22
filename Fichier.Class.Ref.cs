@@ -95,7 +95,30 @@ namespace GalacticShrine {
          **/
         ["Gs"] = new Groupe(
 					"Gs",
-					".GsC", ".GsCc", ".GsP"
+
+          /**
+           * [FR] Extensions pour les fichiers de configuration Galactic-Shrine.<br/>
+           * [EN] Extensions for Galactic-Shrine configuration files.
+           **/
+					".GsC", 
+
+          /**
+           * [FR] Extensions pour les fichiers de configuration cryptée Galactic-Shrine.<br/>
+           * [EN] Extensions for Galactic-Shrine encrypted configuration files.
+           **/
+          ".GsCc",
+
+          /**
+           * [FR] Extensions pour les fichiers archives Galactic-Shrine.<br/>
+           * [EN] Extensions for Galactic-Shrine archive files.
+           **/
+          ".GsP", 
+
+          /**
+           * [FR] Extensions pour les fichiers images Galactic-Shrine.<br/>
+           * [EN] Extensions for Galactic-Shrine image files.
+           **/
+          ".GsI"
 				)
 			}
 		);

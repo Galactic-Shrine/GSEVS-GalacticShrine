@@ -497,7 +497,7 @@ namespace GalacticShrine {
                * [FR] Séparateurs de répertoires multiples dans une rangée; illégal.
                * [EN] Multiple directory separators in a row; illegal.
                */
-							throw new ArgumentException(String.Format(Resources.RepertoiresSeparateursInvalides, Fragment));
+							throw new ArgumentException(String.Format(Resources.SeparateursRepertoireInvalides, Fragment));
 						}
 						else if(Longueur == 2 && Fragment[IndexDeDepart] == '.' && Fragment[IndexDeDepart + 1] == '.') {
 

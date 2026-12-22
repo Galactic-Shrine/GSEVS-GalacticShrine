@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="utf-8"?>
-<root>
+﻿<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
   <!-- 
     Microsoft ResX Schema 
     
@@ -59,52 +59,52 @@
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -117,154 +117,91 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="FichierTermineInvalide" xml:space="preserve">
-    <value>Ֆայլի անունները չեն կարող դադարեցվել ճանապարհ բաժանողի նիշով:</value>
+  <data name="NomFichierTerminaisonInvalide" xml:space="preserve">
+    <value>Ֆայլի անունները չեն կարող դադարեցվել ճանապարհ բաժանողի նիշով:։</value>
   </data>
-  <data name="RepertoiresSeparateursInvalides" xml:space="preserve">
-    <value>«{ 0 }» ուղու հատվածը պարունակում է գրացուցակի անվավեր բաժանարարներ:!</value>
+  <data name="SeparateursRepertoireInvalides" xml:space="preserve">
+    <value>«{0}» ուղու հատվածը պարունակում է գրացուցակի անվավեր բաժանարարներ:։</value>
   </data>
-  <data name="ConsoleEstTropPetite" xml:space="preserve">
-    <value>Աչքե ՛ րս ։ Ինչո ՞ ւ է այս մխիթարիչը շատ փոքր ։</value>
-  </data>
-  <data name="FichierGspInvalide" xml:space="preserve">
-    <value>GSP ֆայլը անվավեր է:</value>
-  </data>
-  <data name="INFO" xml:space="preserve">
+  <data name="Info" xml:space="preserve">
     <value>Տեղեկատվություն</value>
   </data>
-  <data name="SUCCES" xml:space="preserve">
+  <data name="Succes" xml:space="preserve">
     <value>Հաջողություն</value>
   </data>
-  <data name="ERREUR" xml:space="preserve">
+  <data name="Erreur" xml:space="preserve">
     <value>Սխալ</value>
   </data>
-  <data name="AVERTISSEMENT" xml:space="preserve">
+  <data name="Avertissement" xml:space="preserve">
     <value>Նախազգուշացում</value>
   </data>
-  <data name="TailleDeCleInvalide" xml:space="preserve">
-    <value>Անվավեր կոդավորման ստեղնի երկարությունը: Գաղտնագրման բանալին պետք է լինի 32 բայթ ։</value>
+  <data name="CheminVide" xml:space="preserve">
+    <value>Ճանապարհը չի կարող դատարկ լինել։</value>
   </data>
-  <data name="InitArchive" xml:space="preserve">
-    <value>Արխիվի սկզբնավորումը։</value>
+  <data name="NomFichierVide" xml:space="preserve">
+    <value>Ֆայլի անունը չի կարող դատարկ լինել:։</value>
   </data>
-  <data name="CreationDArchive" xml:space="preserve">
-    <value>Ստեղծվում է արխիվ {0}...!</value>
+  <data name="MessageVide" xml:space="preserve">
+    <value>Հաղորդագրությունը չի կարող դատարկ լինել:։</value>
   </data>
-  <data name="FichierAjouteGsP" xml:space="preserve">
-    <value>Ֆայլն ավելացվել է ՝ {0} (սկզբնական չափը ՝ {1} բայթ):!</value>
+  <data name="JournalNonDefini" xml:space="preserve">
+    <value>Մատյանի ֆայլի ուղին կամ անվանումը նշված չէ:։</value>
   </data>
-  <data name="CreationDArchiveTerminee" xml:space="preserve">
-    <value>Արխիվի ստեղծումն ավարտված է ։</value>
+  <data name="AccesRessourceNonAutorise" xml:space="preserve">
+    <value>Պահանջվող ռեսուրսին չթույլատրված մուտք։</value>
   </data>
-  <data name="ExtractionDArchive" xml:space="preserve">
-    <value>Արխիվը հանվում է {0 }- ից...!</value>
+  <data name="ArgumentInvalide" xml:space="preserve">
+    <value>Տրամադրված փաստարկն անվավեր է։</value>
   </data>
-  <data name="SignatureDArchiveInvalide" xml:space="preserve">
-    <value>Արխիվի անվավեր ստորագրություն ։</value>
+  <data name="ArgumentHorsLimites" xml:space="preserve">
+    <value>Վիճաբանությունը սահմաններից դուրս է։</value>
   </data>
-  <data name="VersionGsPNonSupportee" xml:space="preserve">
-    <value>Չսպասարկվող GsP տարբերակ ՝ {0}.!</value>
-  </data>
-  <data name="ErreurGsPDeSomme" xml:space="preserve">
-    <value>Ստուգման վերջնաժամկետի սխալ {0} ֆայլի համար: Հանումն ընդհատվել է ։</value>
-  </data>
-  <data name="NonConcordanceDeLaSommeDeControle" xml:space="preserve">
-    <value>Ստուգման գումարը անհամապատասխան է ։</value>
-  </data>
-  <data name="FichierExtrait" xml:space="preserve">
-    <value>Քաղված ֆայլ ՝ {0}.!</value>
-  </data>
-  <data name="ExtractionTerminee" xml:space="preserve">
-    <value>Քաղվածումն ավարտված է ։</value>
-  </data>
-  <data name="ListeDesFichiersDansLArchive" xml:space="preserve">
-    <value>Արխիվի ֆայլերի ցանկը {0}...!</value>
-  </data>
-  <data name="FichierTrouve" xml:space="preserve">
-    <value>Գտնված ֆայլը ՝ {0}.!</value>
-  </data>
-  <data name="LeCheminNePeutPasEtreVide" xml:space="preserve">
-    <value>Ճանապարհը չի կարող դատարկ լինել ։</value>
-  </data>
-  <data name="LeNomDuFichierNePeutPasEtreVide" xml:space="preserve">
-    <value>Ֆայլի անունը չի կարող դատարկ լինել:</value>
-  </data>
-  <data name="LeMessageNePeutPasEtreVide" xml:space="preserve">
-    <value>Հաղորդագրությունը չի կարող դատարկ լինել:</value>
-  </data>
-  <data name="CheminOuNomDuJournalPasDefini" xml:space="preserve">
-    <value>Մատյանի ֆայլի ուղին կամ անվանումը նշված չէ:!</value>
-  </data>
-  <data name="AlgorithmeHachageNonImplemente" xml:space="preserve">
-    <value>Չի իրականացրել Hash ալգորիթմ:</value>
-  </data>
-  <data name="LeParametreNePeutPasEtreVide" xml:space="preserve">
-    <value>«{0}» պարամետրը չի կարող դատարկ լինել:</value>
-  </data>
-  <data name="ServeurEnLigne" xml:space="preserve">
-    <value>Սերվերը առցանց է ։</value>
-  </data>
-  <data name="ServeurHorsLigne" xml:space="preserve">
-    <value>Սերվերը ցանցից դուրս է:</value>
-  </data>
-  <data name="ErreurConnexionServeur" xml:space="preserve">
-    <value>Սերվերին միանալու սխալ ՝ {0}</value>
-  </data>
-  <data name="MessageExceptionAccesNonAutoriseALaRessourceDemandee" xml:space="preserve">
-    <value>Պահանջվող ռեսուրսին չթույլատրված մուտք ։</value>
-  </data>
-  <data name="MessageExceptionArgumentFourniEstInvalide" xml:space="preserve">
-    <value>Տրամադրված փաստարկն անվավեր է ։</value>
-  </data>
-  <data name="MessageExceptionArgumentEstHorsDesLimitesAutorisees" xml:space="preserve">
-    <value>Վիճաբանությունը սահմաններից դուրս է ։</value>
-  </data>
-  <data name="LArgument" xml:space="preserve">
+  <data name="LibelleArgument" xml:space="preserve">
     <value>Վիճաբանությունը:</value>
   </data>
-  <data name="MessageExceptionLArgumentAvecVars" xml:space="preserve">
-    <value>Վիճաբանություն «{ 0 }»</value>
+  <data name="ArgumentNomme" xml:space="preserve">
+    <value>Վիճաբանություն «{0}»</value>
   </data>
-  <data name="MessageExceptionParamsPossedeUneValeurHorsLimitesValeurActuelleLimitesAutoriseesAvecVars" xml:space="preserve">
-    <value>{0 }- ն ունի սահմաններից դուրս արժեք: Ընթացիկ արժեքը ՝ «{ 1 }»: Թույլատրված սահմանաչափերը ՝ [{2 };{ 3}].!</value>
+  <data name="ParametreHorsLimitesAvecBornes" xml:space="preserve">
+    <value>{0}- ն ունի սահմաններից դուրս արժեք: Ընթացիկ արժեքը ՝ «{1}»: Թույլատրված սահմանաչափերը ՝ [{2};{3}]։</value>
   </data>
-  <data name="MessageExceptionParamsPossedeUneValeurHorsDesLimitesAutoriseesValeurActuelleAvecVars" xml:space="preserve">
-    <value>{0 }- ն ունի թույլատրելի սահմաններից դուրս արժեք: Ընթացիկ արժեքը ՝ '{ 1 }'.!</value>
+  <data name="ParametreHorsLimites" xml:space="preserve">
+    <value>{0}- ն ունի թույլատրելի սահմաններից դուրս արժեք: Ընթացիկ արժեքը ՝ '{1}'։</value>
   </data>
-  <data name="MessageExceptionParamsPossedeUneValeurNonPriseEnChargeValeurActuelleAvecVars" xml:space="preserve">
-    <value>{0 }- ն ունի չսպասարկվող արժեք: Ընթացիկ արժեքը ՝ '{ 1 }'.!</value>
+  <data name="ParametreNonPrisEnCharge" xml:space="preserve">
+    <value>{0}- ն ունի չսպասարկվող արժեք: Ընթացիկ արժեքը ՝ '{1}'։</value>
   </data>
-  <data name="MessageExceptionParamsPossedeUneValeurNonPriseEnChargeValeurActuelleValeursAutoriseesAvecVars" xml:space="preserve">
-    <value>{0 }- ն ունի չսպասարկվող արժեք: Ընթացիկ արժեքը ՝ «{ 1 }»: Թույլատրված արժեքները ՝ {2}.!</value>
+  <data name="ParametreNonPrisEnChargeAvecValeursAutorisees" xml:space="preserve">
+    <value>{0}- ն ունի չսպասարկվող արժեք: Ընթացիկ արժեքը ՝ «{1}»: Թույլատրված արժեքները ՝ {2}։</value>
   </data>
-  <data name="MessageExceptionLeCheminSpecifieEstTropLong" xml:space="preserve">
-    <value>Նշված ճանապարհը չափազանց երկար է ։</value>
+  <data name="CheminTropLong" xml:space="preserve">
+    <value>Նշված ճանապարհը չափազանց երկար է։</value>
   </data>
-  <data name="MessageExceptionUneErreurDeCryptageSEstProduite" xml:space="preserve">
-    <value>Գաղտնագրման սխալ է տեղի ունեցել։!</value>
+  <data name="ErreurGalacticShrine" xml:space="preserve">
+    <value>Galactic-Shrine-ի սխալ է տեղի ունեցել։</value>
   </data>
-  <data name="MessageExceptionUneErreurGalacticShrineSEstProduite" xml:space="preserve">
-    <value>Galactic - Shrine - ի սխալ է տեղի ունեցել ։</value>
+  <data name="FichierIntrouvable" xml:space="preserve">
+    <value>Ֆայլը չի գտնվել։</value>
   </data>
-  <data name="MessageExceptionLeFichierEstIntrouvable" xml:space="preserve">
-    <value>Ֆայլը չգտնվեց:</value>
+  <data name="FormatInvalide" xml:space="preserve">
+    <value>Տրամադրված ձևաչափն անվավեր է։</value>
   </data>
-  <data name="MessageExceptionLeFormatFourniEstInvalide" xml:space="preserve">
-    <value>Տրամադրված ձևաչափն անվավեր է ։</value>
+  <data name="FonctionnaliteNonPriseEnCharge" xml:space="preserve">
+    <value>Այս գործառույթը չի աջակցվում։</value>
   </data>
-  <data name="MessageExceptionCetteFonctionnaliteNEstPasSupportee" xml:space="preserve">
-    <value>Այս գործառույթը չի աջակցվում ։</value>
+  <data name="OperationInvalide" xml:space="preserve">
+    <value>Հայցվող գործողությունն անվավեր է:։</value>
   </data>
-  <data name="MessageExceptionLOperationDemandeeNEstPasValide" xml:space="preserve">
-    <value>Հայցվող գործողությունն անվավեր է:</value>
+  <data name="ValidationEchouee" xml:space="preserve">
+    <value>Վավերացումը ձախողվեց:։</value>
   </data>
-  <data name="MessageExceptionLaValidationAEchoue" xml:space="preserve">
-    <value>Վավերացումը ձախողվեց:</value>
+  <data name="NomVariableEnvironnementVide" xml:space="preserve">
+    <value>Շրջակա միջավայրի փոփոխականի անունը չի կարող դատարկ լինել:։</value>
   </data>
-  <data name="MessageExceptionLeFormatDuGsIdEstInvalide" xml:space="preserve">
-    <value>GsId ֆորմատն անվավեր է:</value>
+  <data name="ArgumentNul" xml:space="preserve">
+    <value>Տրված արգումենտը չի կարող null լինել։</value>
   </data>
-  <data name="LeNomDeLaVariableDEnvironnementNePeutPasEtreVide" xml:space="preserve">
-    <value>Շրջակա միջավայրի փոփոխականի անունը չի կարող դատարկ լինել:!</value>
+  <data name="CleIntrouvable" xml:space="preserve">
+    <value>Պահանջված բանալին չի գտնվել։</value>
   </data>
 </root>

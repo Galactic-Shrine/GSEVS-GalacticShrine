@@ -1,0 +1,207 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="NomFichierTerminaisonInvalide" xml:space="preserve">
+    <value>檔案名稱不能以路徑分隔符號結束。</value>
+  </data>
+  <data name="SeparateursRepertoireInvalides" xml:space="preserve">
+    <value>路徑片段'{0}'包含無效的目錄分隔符號。</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>信息</value>
+  </data>
+  <data name="Succes" xml:space="preserve">
+    <value>大功告成</value>
+  </data>
+  <data name="Erreur" xml:space="preserve">
+    <value>發生錯誤</value>
+  </data>
+  <data name="Avertissement" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="CheminVide" xml:space="preserve">
+    <value>路徑不能為空。</value>
+  </data>
+  <data name="NomFichierVide" xml:space="preserve">
+    <value>文件名不能爲空。</value>
+  </data>
+  <data name="MessageVide" xml:space="preserve">
+    <value>消息不能爲空。</value>
+  </data>
+  <data name="JournalNonDefini" xml:space="preserve">
+    <value>未設定記錄檔的路徑或名稱。</value>
+  </data>
+  <data name="AccesRessourceNonAutorise" xml:space="preserve">
+    <value>未經授權存取請求的資源。</value>
+  </data>
+  <data name="ArgumentInvalide" xml:space="preserve">
+    <value>提供的參數無效。</value>
+  </data>
+  <data name="ArgumentHorsLimites" xml:space="preserve">
+    <value>參數超出範圍。</value>
+  </data>
+  <data name="LibelleArgument" xml:space="preserve">
+    <value>爭論</value>
+  </data>
+  <data name="ArgumentNomme" xml:space="preserve">
+    <value>參數'{0}'</value>
+  </data>
+  <data name="ParametreHorsLimitesAvecBornes" xml:space="preserve">
+    <value>{0} 具有超出界限的值。當前值： '{1}'。允許的限制： [{2}; {3}]。</value>
+  </data>
+  <data name="ParametreHorsLimites" xml:space="preserve">
+    <value>{0} 的值超出了允許的限制。當前值： “ {1} ”。</value>
+  </data>
+  <data name="ParametreNonPrisEnCharge" xml:space="preserve">
+    <value>{0} 具有不受支持的值。當前值： “ {1} ”。</value>
+  </data>
+  <data name="ParametreNonPrisEnChargeAvecValeursAutorisees" xml:space="preserve">
+    <value>{0} 具有不受支持的值。目前值： '{1}'。允許的值： {2}。</value>
+  </data>
+  <data name="CheminTropLong" xml:space="preserve">
+    <value>指定的路徑太長。</value>
+  </data>
+  <data name="ErreurGalacticShrine" xml:space="preserve">
+    <value>發生 Galactic-Shrine 錯誤。</value>
+  </data>
+  <data name="FichierIntrouvable" xml:space="preserve">
+    <value>找不到檔案。</value>
+  </data>
+  <data name="FormatInvalide" xml:space="preserve">
+    <value>提供的格式無效。</value>
+  </data>
+  <data name="FonctionnaliteNonPriseEnCharge" xml:space="preserve">
+    <value>不支援此功能。</value>
+  </data>
+  <data name="OperationInvalide" xml:space="preserve">
+    <value>請求的操作無效。</value>
+  </data>
+  <data name="ValidationEchouee" xml:space="preserve">
+    <value>驗證失敗。</value>
+  </data>
+  <data name="NomVariableEnvironnementVide" xml:space="preserve">
+    <value>環境變數名稱不能為空。</value>
+  </data>
+  <data name="ArgumentNul" xml:space="preserve">
+    <value>提供的引數不能為 null。</value>
+  </data>
+  <data name="CleIntrouvable" xml:space="preserve">
+    <value>找不到要求的索引鍵。</value>
+  </data>
+</root>

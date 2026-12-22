@@ -36,7 +36,7 @@ namespace GalacticShrine.Exceptions {
 		 *   [EN] Default exception message.
 		 * </summary>
 		 **/
-		private static readonly string MessageParDefaut = Resources.MessageExceptionLaValidationAEchoue;
+		private static readonly string MessageParDefaut = Resources.ValidationEchouee;
 
 		/**
 		 * <summary>

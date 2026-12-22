@@ -2,13 +2,15 @@
 
   <PropertyGroup>
     <Nullable>enable</Nullable>
-    <TargetFrameworks>$(Frameworks)</TargetFrameworks>
+	  <TargetFrameworks>$(Frameworks)</TargetFrameworks>
     <Product>$(AssemblyName.Replace("GalacticShrine",  $(Authors)).Replace(".",  " ")) $(Product)</Product>
-    <AssemblyVersion>1.5.0.145</AssemblyVersion>
+    <AssemblyTitle>$(Product)</AssemblyTitle>
+    <AssemblyVersion>1.5.0.167</AssemblyVersion>
     <FileVersion>$(AssemblyVersion)</FileVersion>
     <Version>$(AssemblyVersion)</Version>
-    <Configurations>Debug;Release</Configurations>
+    <Configurations>Debug;Patch Correctif;Minor;Major;Release</Configurations>
     <PackageLicenseFile>LICENSE.md</PackageLicenseFile>
+    <NeutralLanguage>fr</NeutralLanguage>
   </PropertyGroup>
 
   <ItemGroup>

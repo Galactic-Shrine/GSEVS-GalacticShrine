@@ -20,7 +20,7 @@ using GalacticShrine.Properties;
 using static GalacticShrine.DossierReference;
 using static GalacticShrine.FichierReference;
 
-namespace GalacticShrine.Enregistrement {
+namespace GalacticShrine.GsP {
 
 	/**
    * <summary>
@@ -48,7 +48,7 @@ namespace GalacticShrine.Enregistrement {
      *  [EN] Path to the logging folder.
      * </summary>
      **/
-		private string _CheminDuDossier = $"{GalacticShrine.Repertoire["Log"]}";
+		private string _CheminDuDossier = GalacticShrine.Repertoire["Log"].ToString();
 
 		/**
      * <summary>
@@ -110,7 +110,7 @@ namespace GalacticShrine.Enregistrement {
       set {
 
         if(string.IsNullOrWhiteSpace(value: value))
-          throw new ArgumentException(message: Resources.LeCheminNePeutPasEtreVide, paramName: nameof(value));
+          throw new ArgumentException(message: Resources.CheminVide, paramName: nameof(value));
 
         // Vérifie et crée le dossier si nécessaire
         if(!VerifieSiExiste(Localisation: new DossierReference(value))) {
@@ -135,7 +135,7 @@ namespace GalacticShrine.Enregistrement {
       set {
 
         if(string.IsNullOrWhiteSpace(value: value))
-          throw new ArgumentException(message: Resources.LeNomDuFichierNePeutPasEtreVide, paramName: nameof(value));
+          throw new ArgumentException(message: Resources.NomFichierVide, paramName: nameof(value));
 
         _NomDuFichier = value;
         MettreAJourCheminComplet();
@@ -273,7 +273,8 @@ namespace GalacticShrine.Enregistrement {
      *   [EN] Optional sub-level to further categorize the message.
      * </param>
      **/
-		public void Message(Journalisations Niveau, string Message, string TypePersonnalise = null, string SousNiveau = null) => Enregistreur(Niveau: Niveau, Message: Message, TypePersonnalise: TypePersonnalise, SousNiveau: SousNiveau);
+		public void Message(Journalisations Niveau, string Message, string TypePersonnalise = null, string SousNiveau = null) 
+      => Enregistreur(Niveau: Niveau, Message: Message, TypePersonnalise: TypePersonnalise, SousNiveau: SousNiveau);
 
 		/**
      * <summary>
@@ -321,7 +322,8 @@ namespace GalacticShrine.Enregistrement {
      *  [EN] Logs a message with level <see cref="Journalisations.Personnalise"/>.
      * </summary>
      **/
-		public void Personnalise(string TypePersonnalise, string Message) => Enregistreur(Niveau: Journalisations.Personnalise, Message: Message, TypePersonnalise: TypePersonnalise);
+		public void Personnalise(string TypePersonnalise, string Message) 
+      => Enregistreur(Niveau: Journalisations.Personnalise, Message: Message, TypePersonnalise: TypePersonnalise);
 
 		/** 
 		 * <summary>
@@ -337,7 +339,8 @@ namespace GalacticShrine.Enregistrement {
      *  [EN] Sub-level to further categorize the message.
      * </param>
      **/
-		public void Avertissement(string SousNiveau, string Message) => Enregistreur(Niveau: Journalisations.Avertissement, Message: Message, SousNiveau: SousNiveau);
+		public void Avertissement(string SousNiveau, string Message) 
+      => Enregistreur(Niveau: Journalisations.Avertissement, Message: Message, SousNiveau: SousNiveau);
 
 		/** 
 		 * <summary>
@@ -405,15 +408,16 @@ namespace GalacticShrine.Enregistrement {
      *  [EN] Sub-level to further categorize the message.
      * </param>
      **/
-		public void Personnalise(string TypePersonnalise, string SousNiveau, string Message) => Enregistreur(Niveau: Journalisations.Personnalise, Message: Message, TypePersonnalise: TypePersonnalise, SousNiveau: SousNiveau);
+		public void Personnalise(string TypePersonnalise, string SousNiveau, string Message) 
+      => Enregistreur(Niveau: Journalisations.Personnalise, Message: Message, TypePersonnalise: TypePersonnalise, SousNiveau: SousNiveau);
 
     private void Enregistreur(Journalisations Niveau, string Message, string TypePersonnalise = null, string SousNiveau = null) {
 
       if(string.IsNullOrWhiteSpace(value: Message))
-        throw new ArgumentException(message: Resources.LeMessageNePeutPasEtreVide, paramName: nameof(Message));
+        throw new ArgumentException(message: Resources.MessageVide, paramName: nameof(Message));
 
       if(string.IsNullOrWhiteSpace(value: CheminComplet))
-        throw new InvalidOperationException(message: Resources.CheminOuNomDuJournalPasDefini);
+        throw new InvalidOperationException(message: Resources.JournalNonDefini);
 
       string NiveauTexte = TypePersonnalise ?? Niveau.ToString();
 
@@ -430,10 +434,10 @@ namespace GalacticShrine.Enregistrement {
 				else {
 
 					string NiveauLocalise = NiveauTexte
-						.Replace(oldValue: "Info", newValue: Resources.INFO)
-						.Replace(oldValue: "Succes", newValue: Resources.SUCCES)
-						.Replace(oldValue: "Erreur", newValue: Resources.ERREUR)
-						.Replace(oldValue: "Avertissement", newValue: Resources.AVERTISSEMENT);
+						.Replace(oldValue: "Info", newValue: Resources.Info)
+						.Replace(oldValue: "Succes", newValue: Resources.Succes)
+						.Replace(oldValue: "Erreur", newValue: Resources.Erreur)
+						.Replace(oldValue: "Avertissement", newValue: Resources.Avertissement);
 
 					Echelon = $"[{NiveauLocalise}] ";
 				}

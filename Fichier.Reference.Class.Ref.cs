@@ -18,7 +18,6 @@ using System.Collections.Generic;
 using System.IO;
 using System.Text;
 using System.Threading.Tasks;
-
 using GalacticShrine.Enumeration;
 using GalacticShrine.Properties;
 
@@ -49,7 +48,7 @@ namespace GalacticShrine {
 			: base(ObtenirCheminCompletValide(Chemins)) {
 
 			if(NomComplet[^1] == '\\' || NomComplet[^1] == '/') {
-				throw new ArgumentException(Resources.FichierTermineInvalide, nameof(Chemins));
+				throw new ArgumentException(Resources.NomFichierTerminaisonInvalide, nameof(Chemins));
 			}
 		}
 
@@ -1453,141 +1452,6 @@ namespace GalacticShrine {
 
 			ArgumentNullException.ThrowIfNull(InInfo);
 			return InInfo.FullName;
-		}
-	}
-
-	/**
-   * <summary>
-   *   [FR] Méthodes d'extension pour la fonctionnalité FichierReference.
-   *   [EN] Extension methods for FichierReference functionality.
-   * </summary>
-   **/
-	public static class FichierReferenceMethodeDextension {
-
-		/**
-     * <summary>
-     *   [FR] Sérialise manuellement une référence de fichier vers un flux binaire.
-     *   [EN] Manually serializes a file reference to a binary stream.
-     * </summary>
-     * <param name="Redacteur">
-     *   [FR] Rédacteur binaire sur lequel écrire.
-     *   [EN] Binary writer to write to.
-     * </param>
-     * <param name="Fichier">
-     *   [FR] La référence du fichier à écrire.
-     *   [EN] The file reference to write.
-     * </param>
-     **/
-		public static void Ecrire(this BinaryWriter Redacteur, FichierReference Fichier) {
-
-			ArgumentNullException.ThrowIfNull(Redacteur);
-			Redacteur.Write((Fichier == null) ? string.Empty : Fichier.NomComplet);
-		}
-
-		/**
-     * <summary>
-     *   [FR] Sérialise manuellement une référence de fichier vers un flux binaire
-     *        en utilisant une table d'identifiants uniques.
-     *   [EN] Manually serializes a file reference to a binary stream
-     *        using a lookup table of unique identifiers.
-     * </summary>
-     * <param name="Redacteur">
-     *   [FR] Rédacteur binaire sur lequel écrire.
-     *   [EN] Binary writer to write to.
-     * </param>
-     * <param name="Fichier">
-     *   [FR] La référence du fichier à écrire.
-     *   [EN] The file reference to write.
-     * </param>
-     * <param name="FichierAIdUnique">
-     *   [FR] Table associant une référence de fichier à un identifiant unique.
-     *   [EN] Table mapping a file reference to a unique identifier.
-     * </param>
-     **/
-		public static void Ecrire(this BinaryWriter Redacteur, FichierReference Fichier, Dictionary<FichierReference, int> FichierAIdUnique) {
-
-			ArgumentNullException.ThrowIfNull(Redacteur);
-			ArgumentNullException.ThrowIfNull(FichierAIdUnique);
-
-			if(Fichier == null) {
-
-				Redacteur.Write(-1);
-			}
-			else if(FichierAIdUnique.TryGetValue(Fichier, out int IdUnique)) {
-
-				Redacteur.Write(IdUnique);
-			}
-			else {
-
-				IdUnique = FichierAIdUnique.Count;
-				FichierAIdUnique[Fichier] = IdUnique;
-				Redacteur.Write(IdUnique);
-				Redacteur.Ecrire(Fichier);
-			}
-		}
-
-		/**
-     * <summary>
-     *   [FR] Désérialise manuellement une référence de fichier à partir d'un flux binaire.
-     *   [EN] Manually deserializes a file reference from a binary stream.
-     * </summary>
-     * <param name="Lecteur">
-     *   [FR] Lecteur binaire à partir duquel lire.
-     *   [EN] Binary reader to read from.
-     * </param>
-     * <returns>
-     *   [FR] Nouvel objet FichierReference ou null.
-     *   [EN] New FichierReference object or null.
-     * </returns>
-     **/
-		public static FichierReference LireLaReferenceDuFichier(this BinaryReader Lecteur) {
-
-			ArgumentNullException.ThrowIfNull(Lecteur);
-
-			string NomComplet = Lecteur.ReadString();
-			return (NomComplet.Length == 0) ? null : new FichierReference(NomComplet, Aseptise.Aucun);
-		}
-
-		/**
-     * <summary>
-     *   [FR] Désérialise une référence de fichier en utilisant une table de recherche
-     *        pour éviter d'écrire le même nom plus d'une fois.
-     *   [EN] Deserializes a file reference using a lookup table
-     *        to avoid writing the same name more than once.
-     * </summary>
-     * <param name="Lecteur">
-     *   [FR] La source à lire.
-     *   [EN] The source to read from.
-     * </param>
-     * <param name="FichierUnique">
-     *   [FR] Table des références de fichiers uniques.
-     *   [EN] Table of unique file references.
-     * </param>
-     * <returns>
-     *   [FR] Nouvel objet FichierReference.
-     *   [EN] New FichierReference object.
-     * </returns>
-     **/
-		public static FichierReference LireLaReferenceDuFichier(this BinaryReader Lecteur, List<FichierReference> FichierUnique) {
-
-			ArgumentNullException.ThrowIfNull(Lecteur);
-			ArgumentNullException.ThrowIfNull(FichierUnique);
-
-			int IdUnique = Lecteur.ReadInt32();
-			if(IdUnique == -1) {
-
-				return null;
-			}
-			else if(IdUnique < FichierUnique.Count) {
-
-				return FichierUnique[IdUnique];
-			}
-			else {
-
-				FichierReference Resultat = Lecteur.LireLaReferenceDuFichier();
-				FichierUnique.Add(Resultat);
-				return Resultat;
-			}
 		}
 	}
 }

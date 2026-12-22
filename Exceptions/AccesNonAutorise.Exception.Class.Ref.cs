@@ -39,7 +39,7 @@ namespace GalacticShrine.Exceptions {
 		 *   [EN] Default exception message.
 		 * </summary>
 		 **/
-		private static readonly string MessageParDefaut = Resources.MessageExceptionAccesNonAutoriseALaRessourceDemandee;
+		private static readonly string MessageParDefaut = Resources.AccesRessourceNonAutorise;
 
 		/**
 		 * <summary>

@@ -36,7 +36,7 @@ namespace GalacticShrine.Exceptions {
 		 *   [EN] Default exception message.
 		 * </summary>
 		 **/
-		private static readonly string MessageParDefaut = Resources.MessageExceptionLeFichierEstIntrouvable;
+		private static readonly string MessageParDefaut = Resources.FichierIntrouvable;
 
 		/**
 		 * <summary>

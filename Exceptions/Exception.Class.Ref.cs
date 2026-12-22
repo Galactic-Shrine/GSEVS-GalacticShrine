@@ -39,7 +39,7 @@ namespace GalacticShrine.Exceptions {
 		 *   [EN] Default exception message.
 		 * </summary>
 		 **/
-		private static readonly string MessageParDefaut = Resources.MessageExceptionUneErreurGalacticShrineSEstProduite;
+		private static readonly string MessageParDefaut = Resources.ErreurGalacticShrine;
 
 		/**
 		 * <summary>

@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="utf-8"?>
-<root>
+﻿<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
   <!-- 
     Microsoft ResX Schema 
     
@@ -59,52 +59,52 @@
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -117,154 +117,91 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="FichierTermineInvalide" xml:space="preserve">
-    <value>파일 이름은 경로 구분 기호 문자로 종료할 수 없습니다.!</value>
+  <data name="NomFichierTerminaisonInvalide" xml:space="preserve">
+    <value>파일 이름은 경로 구분 기호 문자로 종료할 수 없습니다.</value>
   </data>
-  <data name="RepertoiresSeparateursInvalides" xml:space="preserve">
-    <value>경로 조각 '{0}' 에 잘못된 디렉터리 구분 기호가 포함되어 있습니다.!</value>
+  <data name="SeparateursRepertoireInvalides" xml:space="preserve">
+    <value>경로 조각 '{0}' 에 잘못된 디렉터리 구분 기호가 포함되어 있습니다.</value>
   </data>
-  <data name="ConsoleEstTropPetite" xml:space="preserve">
-    <value>아, 내 눈! 이 콘솔이 왜 너무 작지?!</value>
-  </data>
-  <data name="FichierGspInvalide" xml:space="preserve">
-    <value>유효하지 않은 GSP 파일.!</value>
-  </data>
-  <data name="INFO" xml:space="preserve">
+  <data name="Info" xml:space="preserve">
     <value>정보</value>
   </data>
-  <data name="SUCCES" xml:space="preserve">
+  <data name="Succes" xml:space="preserve">
     <value>성공</value>
   </data>
-  <data name="ERREUR" xml:space="preserve">
+  <data name="Erreur" xml:space="preserve">
     <value>오류</value>
   </data>
-  <data name="AVERTISSEMENT" xml:space="preserve">
+  <data name="Avertissement" xml:space="preserve">
     <value>경고</value>
   </data>
-  <data name="TailleDeCleInvalide" xml:space="preserve">
-    <value>유효하지 않은 암호화 키의 길이입니다. 암호화 키는 32바이트여야 합니다.!</value>
+  <data name="CheminVide" xml:space="preserve">
+    <value>경로는 비워둘 수 없습니다.</value>
   </data>
-  <data name="InitArchive" xml:space="preserve">
-    <value>아카이브 초기화 중.!</value>
+  <data name="NomFichierVide" xml:space="preserve">
+    <value>파일 이름은 비워둘 수 없습니다.</value>
   </data>
-  <data name="CreationDArchive" xml:space="preserve">
-    <value>{0} 에 아카이브 생성 중...!</value>
+  <data name="MessageVide" xml:space="preserve">
+    <value>메시지는 비워둘 수 없습니다.</value>
   </data>
-  <data name="FichierAjouteGsP" xml:space="preserve">
-    <value>추가된 파일: {0} (원래 크기: {1} 바이트).!</value>
+  <data name="JournalNonDefini" xml:space="preserve">
+    <value>로그 파일의 경로 또는 이름이 설정되지 않았습니다.</value>
   </data>
-  <data name="CreationDArchiveTerminee" xml:space="preserve">
-    <value>아카이브 생성 완료.!</value>
+  <data name="AccesRessourceNonAutorise" xml:space="preserve">
+    <value>요청된 리소스에 대한 무단 액세스.</value>
   </data>
-  <data name="ExtractionDArchive" xml:space="preserve">
-    <value>{0} 에서 아카이브 추출 중...!</value>
+  <data name="ArgumentInvalide" xml:space="preserve">
+    <value>제공된 인수가 유효하지 않습니다.</value>
   </data>
-  <data name="SignatureDArchiveInvalide" xml:space="preserve">
-    <value>유효하지 않은 아카이브 서명입니다.!</value>
+  <data name="ArgumentHorsLimites" xml:space="preserve">
+    <value>인수가 범위를 벗어났습니다.</value>
   </data>
-  <data name="VersionGsPNonSupportee" xml:space="preserve">
-    <value>지원되지 않는 GsP 버전: {0}.!</value>
+  <data name="LibelleArgument" xml:space="preserve">
+    <value>논쟁</value>
   </data>
-  <data name="ErreurGsPDeSomme" xml:space="preserve">
-    <value>파일 {0} 에 대한 체크섬 오류. 추출이 중단되었습니다.!</value>
+  <data name="ArgumentNomme" xml:space="preserve">
+    <value>인수 '{0}'</value>
   </data>
-  <data name="NonConcordanceDeLaSommeDeControle" xml:space="preserve">
-    <value>체크섬 불일치.!</value>
+  <data name="ParametreHorsLimitesAvecBornes" xml:space="preserve">
+    <value>{0} 의 범위 외 값이 있습니다. 현재 값: '{1}'. 허용 한계: [{2}; {3}].</value>
   </data>
-  <data name="FichierExtrait" xml:space="preserve">
-    <value>추출된 파일: {0}.!</value>
+  <data name="ParametreHorsLimites" xml:space="preserve">
+    <value>{0} 에 허용된 한도를 벗어난 값이 있습니다. 현재 값: '{1}'.</value>
   </data>
-  <data name="ExtractionTerminee" xml:space="preserve">
-    <value>체크아웃 완료.</value>
+  <data name="ParametreNonPrisEnCharge" xml:space="preserve">
+    <value>{0} 에 지원되지 않는 값이 있습니다. 현재 값: '{1}'.</value>
   </data>
-  <data name="ListeDesFichiersDansLArchive" xml:space="preserve">
-    <value>아카이브 {0} 의 파일 목록...!</value>
+  <data name="ParametreNonPrisEnChargeAvecValeursAutorisees" xml:space="preserve">
+    <value>{0} 에 지원되지 않는 값이 있습니다. 현재 값: '{1}'. 허용된 값: {2}.</value>
   </data>
-  <data name="FichierTrouve" xml:space="preserve">
-    <value>파일을 찾았습니다: {0}.!</value>
+  <data name="CheminTropLong" xml:space="preserve">
+    <value>지정된 경로가 너무 깁니다.</value>
   </data>
-  <data name="LeCheminNePeutPasEtreVide" xml:space="preserve">
-    <value>경로는 비워둘 수 없습니다.!</value>
+  <data name="ErreurGalacticShrine" xml:space="preserve">
+    <value>Galactic-Shrine 오류가 발생했습니다.</value>
   </data>
-  <data name="LeNomDuFichierNePeutPasEtreVide" xml:space="preserve">
-    <value>파일 이름은 비워둘 수 없습니다.!</value>
+  <data name="FichierIntrouvable" xml:space="preserve">
+    <value>파일을 찾을 수 없습니다.</value>
   </data>
-  <data name="LeMessageNePeutPasEtreVide" xml:space="preserve">
-    <value>메시지는 비워둘 수 없습니다.!</value>
+  <data name="FormatInvalide" xml:space="preserve">
+    <value>제공된 형식이 유효하지 않습니다.</value>
   </data>
-  <data name="CheminOuNomDuJournalPasDefini" xml:space="preserve">
-    <value>로그 파일의 경로 또는 이름이 설정되지 않았습니다.!</value>
+  <data name="FonctionnaliteNonPriseEnCharge" xml:space="preserve">
+    <value>이 기능은 지원되지 않습니다.</value>
   </data>
-  <data name="AlgorithmeHachageNonImplemente" xml:space="preserve">
-    <value>해시 알고리즘을 구현하지 않았습니다.</value>
+  <data name="OperationInvalide" xml:space="preserve">
+    <value>요청한 작업이 유효하지 않습니다.</value>
   </data>
-  <data name="LeParametreNePeutPasEtreVide" xml:space="preserve">
-    <value>매개 변수 `{0}` 은 (는) 비워둘 수 없습니다.!</value>
+  <data name="ValidationEchouee" xml:space="preserve">
+    <value>유효성 검사에 실패했습니다.</value>
   </data>
-  <data name="ServeurEnLigne" xml:space="preserve">
-    <value>서버가 온라인 상태입니다.!</value>
+  <data name="NomVariableEnvironnementVide" xml:space="preserve">
+    <value>환경 변수 이름은 비워 둘 수 없습니다.</value>
   </data>
-  <data name="ServeurHorsLigne" xml:space="preserve">
-    <value>서버가 오프라인 상태입니다.!</value>
+  <data name="ArgumentNul" xml:space="preserve">
+    <value>제공된 인수는 null일 수 없습니다.</value>
   </data>
-  <data name="ErreurConnexionServeur" xml:space="preserve">
-    <value>서버에 연결하는 중 오류 발생: {0}!</value>
-  </data>
-  <data name="MessageExceptionAccesNonAutoriseALaRessourceDemandee" xml:space="preserve">
-    <value>요청된 리소스에 대한 무단 액세스.!</value>
-  </data>
-  <data name="MessageExceptionArgumentFourniEstInvalide" xml:space="preserve">
-    <value>제공된 인수가 유효하지 않습니다.!</value>
-  </data>
-  <data name="MessageExceptionArgumentEstHorsDesLimitesAutorisees" xml:space="preserve">
-    <value>인수가 범위를 벗어났습니다.!</value>
-  </data>
-  <data name="LArgument" xml:space="preserve">
-    <value>논쟁!</value>
-  </data>
-  <data name="MessageExceptionLArgumentAvecVars" xml:space="preserve">
-    <value>인수 '{0}'!</value>
-  </data>
-  <data name="MessageExceptionParamsPossedeUneValeurHorsLimitesValeurActuelleLimitesAutoriseesAvecVars" xml:space="preserve">
-    <value>{0} 의 범위 외 값이 있습니다. 현재 값: '{1}'. 허용 한계: [{2}; {3}].!</value>
-  </data>
-  <data name="MessageExceptionParamsPossedeUneValeurHorsDesLimitesAutoriseesValeurActuelleAvecVars" xml:space="preserve">
-    <value>{0} 에 허용된 한도를 벗어난 값이 있습니다. 현재 값: '{1}'.!</value>
-  </data>
-  <data name="MessageExceptionParamsPossedeUneValeurNonPriseEnChargeValeurActuelleAvecVars" xml:space="preserve">
-    <value>{0} 에 지원되지 않는 값이 있습니다. 현재 값: '{1}'.!</value>
-  </data>
-  <data name="MessageExceptionParamsPossedeUneValeurNonPriseEnChargeValeurActuelleValeursAutoriseesAvecVars" xml:space="preserve">
-    <value>{0} 에 지원되지 않는 값이 있습니다. 현재 값: '{1}'. 허용된 값: {2}.!</value>
-  </data>
-  <data name="MessageExceptionLeCheminSpecifieEstTropLong" xml:space="preserve">
-    <value>지정된 경로가 너무 깁니다.!</value>
-  </data>
-  <data name="MessageExceptionUneErreurDeCryptageSEstProduite" xml:space="preserve">
-    <value>암호화 오류가 발생했습니다.!</value>
-  </data>
-  <data name="MessageExceptionUneErreurGalacticShrineSEstProduite" xml:space="preserve">
-    <value>은하-신사 오류가 발생했습니다!</value>
-  </data>
-  <data name="MessageExceptionLeFichierEstIntrouvable" xml:space="preserve">
-    <value>파일을 찾을 수 없습니다.!</value>
-  </data>
-  <data name="MessageExceptionLeFormatFourniEstInvalide" xml:space="preserve">
-    <value>제공된 형식이 유효하지 않습니다.!</value>
-  </data>
-  <data name="MessageExceptionCetteFonctionnaliteNEstPasSupportee" xml:space="preserve">
-    <value>이 기능은 지원되지 않습니다.!</value>
-  </data>
-  <data name="MessageExceptionLOperationDemandeeNEstPasValide" xml:space="preserve">
-    <value>요청한 작업이 유효하지 않습니다.!</value>
-  </data>
-  <data name="MessageExceptionLaValidationAEchoue" xml:space="preserve">
-    <value>유효성 검사에 실패했습니다.!</value>
-  </data>
-  <data name="MessageExceptionLeFormatDuGsIdEstInvalide" xml:space="preserve">
-    <value>GsId 형식이 유효하지 않습니다.!</value>
-  </data>
-  <data name="LeNomDeLaVariableDEnvironnementNePeutPasEtreVide" xml:space="preserve">
-    <value>환경 변수 이름은 비워 둘 수 없습니다.!</value>
+  <data name="CleIntrouvable" xml:space="preserve">
+    <value>요청한 키를 찾을 수 없습니다.</value>
   </data>
 </root>

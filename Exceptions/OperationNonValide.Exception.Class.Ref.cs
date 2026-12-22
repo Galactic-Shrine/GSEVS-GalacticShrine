@@ -35,7 +35,7 @@ namespace GalacticShrine.Exceptions {
 		 *   [EN] Default exception message.
 		 * </summary>
 		 **/
-		private static readonly string MessageParDefaut = Resources.MessageExceptionLOperationDemandeeNEstPasValide;
+		private static readonly string MessageParDefaut = Resources.OperationInvalide;
 
 		/**
 		 * <summary>

@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="utf-8"?>
-<root>
+﻿<?xml version='1.0' encoding='utf-8'?>
+<root xmlns:ns1="urn:schemas-microsoft-com:xml-msdata" xmlns:xs="http://www.w3.org/2001/XMLSchema">
   <!-- 
     Microsoft ResX Schema 
     
@@ -59,52 +59,52 @@
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
+  <xs:schema id="root">
+    <xs:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xs:element name="root" ns1:IsDataSet="true">
+      <xs:complexType>
+        <xs:choice maxOccurs="unbounded">
+          <xs:element name="metadata">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" />
+              </xs:sequence>
+              <xs:attribute name="name" use="required" type="xsd:string" />
+              <xs:attribute name="type" type="xsd:string" />
+              <xs:attribute name="mimetype" type="xsd:string" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="assembly">
+            <xs:complexType>
+              <xs:attribute name="alias" type="xsd:string" />
+              <xs:attribute name="name" type="xsd:string" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="data">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+                <xs:element name="comment" type="xsd:string" minOccurs="0" ns1:Ordinal="2" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" ns1:Ordinal="1" />
+              <xs:attribute name="type" type="xsd:string" ns1:Ordinal="3" />
+              <xs:attribute name="mimetype" type="xsd:string" ns1:Ordinal="4" />
+              <xs:attribute ref="xml:space" />
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="resheader">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="value" type="xsd:string" minOccurs="0" ns1:Ordinal="1" />
+              </xs:sequence>
+              <xs:attribute name="name" type="xsd:string" use="required" />
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
   </resheader>
@@ -117,154 +117,91 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="FichierTermineInvalide" xml:space="preserve">
-    <value>Cha ghabh ainmean nam faidhlichean a chrìochnachadh le caractar dealachaidh slighe.!</value>
+  <data name="NomFichierTerminaisonInvalide" xml:space="preserve">
+    <value>Cha ghabh ainmean nam faidhlichean a chrìochnachadh le caractar dealachaidh slighe.</value>
   </data>
-  <data name="RepertoiresSeparateursInvalides" xml:space="preserve">
-    <value>Tha luchd - dealachaidh nam pasganan mì - dhligheach ann an criomagan na slighe "{ 0 }".</value>
+  <data name="SeparateursRepertoireInvalides" xml:space="preserve">
+    <value>Tha luchd - dealachaidh nam pasganan mì - dhligheach ann an criomagan na slighe "{0}".</value>
   </data>
-  <data name="ConsoleEstTropPetite" xml:space="preserve">
-    <value>[Ùisdean] Carson a tha seo ro bheag?</value>
-  </data>
-  <data name="FichierGspInvalide" xml:space="preserve">
-    <value>Faidhle GSP mì - dhligheach!</value>
-  </data>
-  <data name="INFO" xml:space="preserve">
+  <data name="Info" xml:space="preserve">
     <value>Fiosrachadh</value>
   </data>
-  <data name="SUCCES" xml:space="preserve">
+  <data name="Succes" xml:space="preserve">
     <value>Soirbheachas</value>
   </data>
-  <data name="ERREUR" xml:space="preserve">
+  <data name="Erreur" xml:space="preserve">
     <value>Mearachd</value>
   </data>
-  <data name="AVERTISSEMENT" xml:space="preserve">
+  <data name="Avertissement" xml:space="preserve">
     <value>Rabhadh</value>
   </data>
-  <data name="TailleDeCleInvalide" xml:space="preserve">
-    <value>Faid na h - iuchrach crioptachaidh neo - dhligheach. Feumaidh an iuchair crioptachaidh a bhith 32 bytes!</value>
+  <data name="CheminVide" xml:space="preserve">
+    <value>Chan fhaod an t-slighe a bhith falamh.</value>
   </data>
-  <data name="InitArchive" xml:space="preserve">
-    <value>A 'tòiseachadh tasglann!</value>
+  <data name="NomFichierVide" xml:space="preserve">
+    <value>Chan urrainn ainm an fhaidhle a bhith falamh.</value>
   </data>
-  <data name="CreationDArchive" xml:space="preserve">
-    <value>A 'cruthachadh tasglann aig {0}...!</value>
+  <data name="MessageVide" xml:space="preserve">
+    <value>Chan urrainn don teachdaireachd a bhith falamh.</value>
   </data>
-  <data name="FichierAjouteGsP" xml:space="preserve">
-    <value>Chuir am faidhle: {0} (am meud tùsail: {1} bytes).!</value>
+  <data name="JournalNonDefini" xml:space="preserve">
+    <value>Chan eil slighe no ainm an fhaidhle log air a shuidheachadh.</value>
   </data>
-  <data name="CreationDArchiveTerminee" xml:space="preserve">
-    <value>Cruthachadh tasglann crìochnaichte!</value>
+  <data name="AccesRessourceNonAutorise" xml:space="preserve">
+    <value>Chan eil cead inntrigidh dhan ghoireas a chaidh iarraidh.</value>
   </data>
-  <data name="ExtractionDArchive" xml:space="preserve">
-    <value>A 'toirt a - mach tasglann bho {0}...!</value>
+  <data name="ArgumentInvalide" xml:space="preserve">
+    <value>Tha an argamaid a chaidh a thoirt seachad mì - dhligheach.</value>
   </data>
-  <data name="SignatureDArchiveInvalide" xml:space="preserve">
-    <value>Soidhneadh tasglainn mì - dhligheach!</value>
+  <data name="ArgumentHorsLimites" xml:space="preserve">
+    <value>Tha an argamaid taobh a-muigh nan crìochan ceadaichte.</value>
   </data>
-  <data name="VersionGsPNonSupportee" xml:space="preserve">
-    <value>Tionndadh GsP gun taic: {0}!</value>
+  <data name="LibelleArgument" xml:space="preserve">
+    <value>An argamaid</value>
   </data>
-  <data name="ErreurGsPDeSomme" xml:space="preserve">
-    <value>Mearachd leis an t - suim - dearbhaidh airson an fhaidhle {0}. Tha sin dìreach lazy!</value>
+  <data name="ArgumentNomme" xml:space="preserve">
+    <value>Tha argamaid '{0}'</value>
   </data>
-  <data name="NonConcordanceDeLaSommeDeControle" xml:space="preserve">
-    <value>Tha sin dìreach lazy!</value>
+  <data name="ParametreHorsLimitesAvecBornes" xml:space="preserve">
+    <value>Tha luach a - muigh aig {0}. Luach làithreach: '{1}'. Cuingeachaidhean ceadaichte: [{2}; {3}].</value>
   </data>
-  <data name="FichierExtrait" xml:space="preserve">
-    <value>Faidhle air a thoirt a - mach: {0}.</value>
+  <data name="ParametreHorsLimites" xml:space="preserve">
+    <value>Tha luach aig {0} taobh a - muigh nan crìochan ceadaichte. Luach làithreach: '{1}'.</value>
   </data>
-  <data name="ExtractionTerminee" xml:space="preserve">
-    <value>Tha sin dìreach lazy!</value>
+  <data name="ParametreNonPrisEnCharge" xml:space="preserve">
+    <value>Tha luach gun taic aig {0}. Luach làithreach: '{1}'.</value>
   </data>
-  <data name="ListeDesFichiersDansLArchive" xml:space="preserve">
-    <value>Liosta de fhaidhlichean ann an tasglann {0}...!</value>
+  <data name="ParametreNonPrisEnChargeAvecValeursAutorisees" xml:space="preserve">
+    <value>Tha luach gun taic aig {0}. Luach làithreach: '{1}'. Luachan ceadaichte: {2}.</value>
   </data>
-  <data name="FichierTrouve" xml:space="preserve">
-    <value>Chaidh am faidhle a lorg: {0}.</value>
+  <data name="CheminTropLong" xml:space="preserve">
+    <value>Tha an t-slighe ainmichte ro fhada.</value>
   </data>
-  <data name="LeCheminNePeutPasEtreVide" xml:space="preserve">
-    <value>Chan urrainn don t - slighe a bhith sgoinneil!</value>
+  <data name="ErreurGalacticShrine" xml:space="preserve">
+    <value>Thachair mearachd Galactic-Shrine.</value>
   </data>
-  <data name="LeNomDuFichierNePeutPasEtreVide" xml:space="preserve">
-    <value>Chan urrainn ainm an fhaidhle a bhith falamh!</value>
+  <data name="FichierIntrouvable" xml:space="preserve">
+    <value>Cha deach am faidhle a lorg.</value>
   </data>
-  <data name="LeMessageNePeutPasEtreVide" xml:space="preserve">
-    <value>Chan urrainn don teachdaireachd a bhith falamh!</value>
+  <data name="FormatInvalide" xml:space="preserve">
+    <value>Tha am fòrmat a chaidh a thoirt seachad mì-dhligheach.</value>
   </data>
-  <data name="CheminOuNomDuJournalPasDefini" xml:space="preserve">
-    <value>Chan eil slighe no ainm an fhaidhle log air a shuidheachadh!</value>
+  <data name="FonctionnaliteNonPriseEnCharge" xml:space="preserve">
+    <value>Chan eil taic ris an fheart seo.</value>
   </data>
-  <data name="AlgorithmeHachageNonImplemente" xml:space="preserve">
-    <value>Cha do chuir Algorithm Hash.</value>
+  <data name="OperationInvalide" xml:space="preserve">
+    <value>Tha an obair a chaidh iarraidh mì - dhligheach.</value>
   </data>
-  <data name="LeParametreNePeutPasEtreVide" xml:space="preserve">
-    <value>Chan urrainn don phasgan '{0}' a bhith falamh.!</value>
+  <data name="ValidationEchouee" xml:space="preserve">
+    <value>Dh'fhàillig an dearbhadh.</value>
   </data>
-  <data name="ServeurEnLigne" xml:space="preserve">
-    <value>Tha an t - seirbheisiche air - loidhne!</value>
+  <data name="NomVariableEnvironnementVide" xml:space="preserve">
+    <value>Chan urrainn ainm caochlaideach na h - àrainneachd a bhith falamh.</value>
   </data>
-  <data name="ServeurHorsLigne" xml:space="preserve">
-    <value>Tha an frithealaiche far - loidhne!</value>
+  <data name="ArgumentNul" xml:space="preserve">
+    <value>Chan fhaod an argamaid a chaidh a thoirt seachad a bhith null.</value>
   </data>
-  <data name="ErreurConnexionServeur" xml:space="preserve">
-    <value>Mearachd a 'ceangal ris an fhrithealaiche: {0}!</value>
-  </data>
-  <data name="MessageExceptionAccesNonAutoriseALaRessourceDemandee" xml:space="preserve">
-    <value>Gun a bhith a 'toirt a - steach an t - seirbheis a chaidh iarraidh!</value>
-  </data>
-  <data name="MessageExceptionArgumentFourniEstInvalide" xml:space="preserve">
-    <value>Tha an argamaid a chaidh a thoirt seachad mì - dhligheach!</value>
-  </data>
-  <data name="MessageExceptionArgumentEstHorsDesLimitesAutorisees" xml:space="preserve">
-    <value>Tha sin dìreach lazy!</value>
-  </data>
-  <data name="LArgument" xml:space="preserve">
-    <value>Tha sin dìreachlazy!</value>
-  </data>
-  <data name="MessageExceptionLArgumentAvecVars" xml:space="preserve">
-    <value>Tha argamaid '{ 0}'!</value>
-  </data>
-  <data name="MessageExceptionParamsPossedeUneValeurHorsLimitesValeurActuelleLimitesAutoriseesAvecVars" xml:space="preserve">
-    <value>Tha luach a - muigh aig {0}. Luach làithreach: '{ 1 }'. Cuingeachaidhean ceadaichte: [{2}; {3}].!</value>
-  </data>
-  <data name="MessageExceptionParamsPossedeUneValeurHorsDesLimitesAutoriseesValeurActuelleAvecVars" xml:space="preserve">
-    <value>Tha luach aig {0} taobh a - muigh nan crìochan ceadaichte. Luach làithreach: '{ 1 }'.</value>
-  </data>
-  <data name="MessageExceptionParamsPossedeUneValeurNonPriseEnChargeValeurActuelleAvecVars" xml:space="preserve">
-    <value>Tha luach gun taic aig {0}. Luach làithreach: '{ 1 }'.</value>
-  </data>
-  <data name="MessageExceptionParamsPossedeUneValeurNonPriseEnChargeValeurActuelleValeursAutoriseesAvecVars" xml:space="preserve">
-    <value>Tha luach gun taic aig {0}. Luach làithreach: '{ 1 }'. Luachan ceadaichte: {2}.</value>
-  </data>
-  <data name="MessageExceptionLeCheminSpecifieEstTropLong" xml:space="preserve">
-    <value>Tha sin dìreach lazy!</value>
-  </data>
-  <data name="MessageExceptionUneErreurDeCryptageSEstProduite" xml:space="preserve">
-    <value>Thachair mearachd crioptachaidh!</value>
-  </data>
-  <data name="MessageExceptionUneErreurGalacticShrineSEstProduite" xml:space="preserve">
-    <value>Tha sin dìreach lazy!</value>
-  </data>
-  <data name="MessageExceptionLeFichierEstIntrouvable" xml:space="preserve">
-    <value>Cha b 'urrainn dhuinn am faidhle a lorg!</value>
-  </data>
-  <data name="MessageExceptionLeFormatFourniEstInvalide" xml:space="preserve">
-    <value>Tha am foirmle a tha air a thoirt seachad mì - dhligheach!</value>
-  </data>
-  <data name="MessageExceptionCetteFonctionnaliteNEstPasSupportee" xml:space="preserve">
-    <value>Chan eil am feart seo a 'toirt taic!</value>
-  </data>
-  <data name="MessageExceptionLOperationDemandeeNEstPasValide" xml:space="preserve">
-    <value>Tha an obair a chaidh iarraidh mì - dhligheach!</value>
-  </data>
-  <data name="MessageExceptionLaValidationAEchoue" xml:space="preserve">
-    <value>Dh'fhàillig an dearbhadh.!</value>
-  </data>
-  <data name="MessageExceptionLeFormatDuGsIdEstInvalide" xml:space="preserve">
-    <value>Tha cruth GSId mì - dhligheach!</value>
-  </data>
-  <data name="LeNomDeLaVariableDEnvironnementNePeutPasEtreVide" xml:space="preserve">
-    <value>Chan urrainn ainm caochlaideach na h - àrainneachd a bhith falamh!</value>
+  <data name="CleIntrouvable" xml:space="preserve">
+    <value>Cha deach an iuchair a chaidh iarraidh a lorg.</value>
   </data>
 </root>

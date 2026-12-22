@@ -16,7 +16,6 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
-
 using GalacticShrine.Enumeration;
 
 namespace GalacticShrine {
@@ -235,7 +234,7 @@ namespace GalacticShrine {
 				LongueurDuParent++;
 			}
 
-			return new DossierReference(Fichier.NomComplet.Substring(0, LongueurDuParent), Desinfecter.Aucun);
+			return new DossierReference(Fichier.NomComplet[..LongueurDuParent], Desinfecter.Aucun);
 		}
 
 		/**
@@ -337,8 +336,7 @@ namespace GalacticShrine {
      *   [EN] The directory containing the file, or null.
      * </returns>
      **/
-		public static DossierReference? DepuisLeFichier(FichierReference Fichier) =>
-			(Fichier == null) ? null : Fichier.Repertoire;
+		public static DossierReference? DepuisLeFichier(FichierReference Fichier) => (Fichier == null) ? null : Fichier.Repertoire;
 
 		/**
      * <summary>
@@ -717,57 +715,6 @@ namespace GalacticShrine {
 
 			ArgumentNullException.ThrowIfNull(InfoRepertoire);
 			return InfoRepertoire.FullName;
-		}
-	}
-
-	/**
-   * <summary>
-   *   [FR] Méthodes d'extension pour passer des arguments DossierReference.
-   *   [EN] Extension methods for passing DossierReference arguments.
-   * </summary>
-   **/
-	public static class DossierReferenceMethodeDextension {
-
-		/**
-     * <summary>
-     *   [FR] Désérialisation manuelle d'une référence de répertoire à partir d'un flux binaire.
-     *   [EN] Manually deserialize a directory reference from a binary stream.
-     * </summary>
-     * <param name="Lecteur">
-     *   [FR] Lecteur binaire à partir duquel lire.
-     *   [EN] Binary reader to read from.
-     * </param>
-     * <returns>
-     *   [FR] Nouvel objet DossierReference, ou null.
-     *   [EN] New DossierReference object, or null.
-     * </returns>
-     **/
-		public static DossierReference? ConsulterLeDossierReference(this BinaryReader Lecteur) {
-
-			ArgumentNullException.ThrowIfNull(Lecteur);
-
-			string NomComplet = Lecteur.ReadString();
-			return (NomComplet.Length == 0) ? null : new DossierReference(NomComplet, Desinfecter.Aucun);
-		}
-
-		/**
-     * <summary>
-     *   [FR] Sérialise manuellement une référence de répertoire vers un flux binaire.
-     *   [EN] Manually serialize a directory reference to a binary stream.
-     * </summary>
-     * <param name="Redacteur">
-     *   [FR] Rédacteur binaire sur lequel écrire.
-     *   [EN] Binary writer to write to.
-     * </param>
-     * <param name="Repertoire">
-     *   [FR] La référence du répertoire à écrire.
-     *   [EN] The directory reference to write.
-     * </param>
-     **/
-		public static void Ecrire(this BinaryWriter Redacteur, DossierReference Repertoire) {
-
-			ArgumentNullException.ThrowIfNull(Redacteur);
-			Redacteur.Write((Repertoire == null) ? string.Empty : Repertoire.NomComplet);
 		}
 	}
 }
