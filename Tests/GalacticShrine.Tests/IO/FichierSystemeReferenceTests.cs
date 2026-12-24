@@ -236,7 +236,7 @@ public sealed class FichierSystemeReferenceTests {
 
     memoire.Position = 0;
     using var lecteur = new BinaryReader(memoire, Encoding.UTF8, leaveOpen: true);
-    FichierReference resultat = lecteur.LireLaReferenceDuFichier();
+    FichierReference? resultat = lecteur.LireLaReferenceDuFichier();
 
     Assert.Equal(fichier, resultat);
   }
