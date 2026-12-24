@@ -153,7 +153,7 @@ namespace GalacticShrine.Stockage {
      *   [EN] <c>true</c> if the group was found; otherwise <c>false</c>.
      * </returns>
      **/
-		public bool EssayerObtenirGroupe(string NomDuGroupe, out Groupe Groupe) {
+		public bool EssayerObtenirGroupe(string NomDuGroupe, [System.Diagnostics.CodeAnalysis.NotNullWhen(true)] out Groupe? Groupe) {
 
 			ArgumentException.ThrowIfNullOrEmpty(NomDuGroupe, nameof(NomDuGroupe));
 			return _Groupes.TryGetValue(NomDuGroupe, out Groupe);

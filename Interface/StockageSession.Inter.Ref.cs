@@ -56,7 +56,7 @@ namespace GalacticShrine.Interface {
      *   [EN] Returns the string data, or <c>null</c> if not found.
      * </returns>
      **/
-		string Charger(string Cle);
+		string? Charger(string Cle);
 
 		/**
      * <summary>
@@ -100,6 +100,6 @@ namespace GalacticShrine.Interface {
      *   [EN] A task returning the string data, or <c>null</c> if not found.
      * </returns>
      **/
-		Task<string> ChargerAsync(string Cle, CancellationToken JetonAnnulation = default);
+		Task<string?> ChargerAsync(string Cle, CancellationToken JetonAnnulation = default);
 	}
 }

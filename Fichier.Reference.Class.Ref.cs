@@ -203,7 +203,7 @@ namespace GalacticShrine {
      *   [EN] True if the names represent the same object, False otherwise.
      * </returns>
      **/
-		public bool Equals(FichierReference Objet) => Objet == this;
+		public bool Equals(FichierReference? Objet) => Objet == this;
 
 		/**
      * <summary>
@@ -219,7 +219,7 @@ namespace GalacticShrine {
      *   [EN] True if the names represent the same object, False otherwise.
      * </returns>
      **/
-		public override bool Equals(object Objet) => (Objet is FichierReference) && ((FichierReference)Objet) == this;
+		public override bool Equals(object? Objet) => Objet is FichierReference Reference && Reference == this;
 
 		/**
      * <summary>
@@ -1392,7 +1392,7 @@ namespace GalacticShrine {
      *   [EN] False if the names represent the same object, True otherwise.
      * </returns>
      **/
-		public static bool operator !=(FichierReference ObjetA, FichierReference ObjetB) => !(ObjetA == ObjetB);
+		public static bool operator !=(FichierReference? ObjetA, FichierReference? ObjetB) => !(ObjetA == ObjetB);
 
 		/**
      * <summary>
@@ -1416,18 +1416,14 @@ namespace GalacticShrine {
      *   [EN] True if the names represent the same object, False otherwise.
      * </returns>
      **/
-		public static bool operator ==(FichierReference ObjetA, FichierReference ObjetB) {
+		public static bool operator ==(FichierReference? ObjetA, FichierReference? ObjetB) {
 
-#pragma warning disable IDE0041 // Utiliser la vérification 'is null'
-			if((object)ObjetA == null) {
+			if(ObjetA is null) {
 
-				return (object)ObjetB == null;
+				return ObjetB is null;
 			}
-			else {
 
-				return (object)ObjetB != null && ObjetA.NomComplet.Equals(ObjetB.NomComplet, Comparaison);
-			}
-#pragma warning restore IDE0041 // Utiliser la vérification 'is null'
+			return ObjetB is not null && ObjetA.NomComplet.Equals(ObjetB.NomComplet, Comparaison);
 		}
 
 		/**

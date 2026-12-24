@@ -48,7 +48,7 @@ namespace GalacticShrine.GsP {
      *  [EN] Path to the logging folder.
      * </summary>
      **/
-		private string _CheminDuDossier = GalacticShrine.Repertoire["Log"].ToString();
+		private string _CheminDuDossier = GalacticShrine.Repertoire["Log"].ToString() ?? string.Empty;
 
 		/**
      * <summary>
@@ -56,7 +56,7 @@ namespace GalacticShrine.GsP {
      *  [EN] Log file name without extension.
      * </summary>
      **/
-		private string _NomDuFichier;
+		private string? _NomDuFichier;
 
 		/**
      * <summary>
@@ -95,7 +95,7 @@ namespace GalacticShrine.GsP {
      *  [EN] Full path of the log file.
      * </summary>
      **/
-		private string CheminComplet { get; set; }
+		private string? CheminComplet { get; set; }
 
 		/**
      * <summary>
@@ -128,7 +128,8 @@ namespace GalacticShrine.GsP {
      *  [EN] Log file name without extension
      * </summary>
      **/
-		public string Nom {
+		[System.Diagnostics.CodeAnalysis.DisallowNull]
+		public string? Nom {
 
       get => _NomDuFichier;
 
@@ -219,7 +220,7 @@ namespace GalacticShrine.GsP {
      *  [EN] Indicates whether a separate log file should be created for each day (default: true).
      * </param>
      **/
-		public Journalisation(string CheminDuDossier = null, string NomDuFichier = null, bool UnParJour = true) {
+		public Journalisation(string? CheminDuDossier = null, string? NomDuFichier = null, bool UnParJour = true) {
 
 			if(!string.IsNullOrWhiteSpace(CheminDuDossier))
 				Chemin = CheminDuDossier;
@@ -273,7 +274,7 @@ namespace GalacticShrine.GsP {
      *   [EN] Optional sub-level to further categorize the message.
      * </param>
      **/
-		public void Message(Journalisations Niveau, string Message, string TypePersonnalise = null, string SousNiveau = null) 
+		public void Message(Journalisations Niveau, string Message, string? TypePersonnalise = null, string? SousNiveau = null) 
       => Enregistreur(Niveau: Niveau, Message: Message, TypePersonnalise: TypePersonnalise, SousNiveau: SousNiveau);
 
 		/**
@@ -411,7 +412,7 @@ namespace GalacticShrine.GsP {
 		public void Personnalise(string TypePersonnalise, string SousNiveau, string Message) 
       => Enregistreur(Niveau: Journalisations.Personnalise, Message: Message, TypePersonnalise: TypePersonnalise, SousNiveau: SousNiveau);
 
-    private void Enregistreur(Journalisations Niveau, string Message, string TypePersonnalise = null, string SousNiveau = null) {
+    private void Enregistreur(Journalisations Niveau, string Message, string? TypePersonnalise = null, string? SousNiveau = null) {
 
       if(string.IsNullOrWhiteSpace(value: Message))
         throw new ArgumentException(message: Resources.MessageVide, paramName: nameof(Message));

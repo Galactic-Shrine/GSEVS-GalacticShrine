@@ -107,7 +107,7 @@ namespace GalacticShrine {
      *   [EN] A new DossierReference representing the parent directory, or null if this directory is a root.
      * </returns>
      **/
-		public DossierReference RepertoireParrent {
+		public DossierReference? RepertoireParrent {
 
 			get {
 
@@ -180,7 +180,7 @@ namespace GalacticShrine {
      *   [EN] True if the names represent the same object, False otherwise.
      * </returns>
      **/
-		public bool Equals(DossierReference Objet) => Objet == this;
+		public bool Equals(DossierReference? Objet) => Objet == this;
 
 		/**
      * <summary>
@@ -196,7 +196,7 @@ namespace GalacticShrine {
      *   [EN] True if the names represent the same object, False otherwise.
      * </returns>
      **/
-		public override bool Equals(object Objet) => (Objet is DossierReference) && ((DossierReference)Objet) == this;
+		public override bool Equals(object? Objet) => Objet is DossierReference Reference && Reference == this;
 
 		/**
      * <summary>
@@ -336,7 +336,7 @@ namespace GalacticShrine {
      *   [EN] The directory containing the file, or null.
      * </returns>
      **/
-		public static DossierReference? DepuisLeFichier(FichierReference Fichier) => (Fichier == null) ? null : Fichier.Repertoire;
+		public static DossierReference? DepuisLeFichier(FichierReference? Fichier) => Fichier?.Repertoire;
 
 		/**
      * <summary>
@@ -620,17 +620,13 @@ namespace GalacticShrine {
      *   [EN] True if the names represent the same object, False otherwise.
      * </returns>
      **/
-		public static bool operator ==(DossierReference ObjetA, DossierReference ObjetB) {
-#pragma warning disable IDE0041 // Utiliser la vérification 'is null'
-			if((object)ObjetA == null) {
+		public static bool operator ==(DossierReference? ObjetA, DossierReference? ObjetB) {
+			if(ObjetA is null) {
 
-				return (object)ObjetB == null;
+				return ObjetB is null;
 			}
-			else {
 
-				return (object)ObjetB != null && ObjetA.NomComplet.Equals(ObjetB.NomComplet, Comparaison);
-			}
-#pragma warning restore IDE0041 // Utiliser la vérification 'is null'
+			return ObjetB is not null && ObjetA.NomComplet.Equals(ObjetB.NomComplet, Comparaison);
 		}
 
 		/**
@@ -651,7 +647,7 @@ namespace GalacticShrine {
      *   [EN] False if the names represent the same object, True otherwise.
      * </returns>
      **/
-		public static bool operator !=(DossierReference ObjetA, DossierReference ObjetB) => !(ObjetA == ObjetB);
+		public static bool operator !=(DossierReference? ObjetA, DossierReference? ObjetB) => !(ObjetA == ObjetB);
 
 		/**
      * <summary>

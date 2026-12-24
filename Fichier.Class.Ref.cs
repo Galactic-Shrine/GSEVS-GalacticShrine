@@ -158,7 +158,7 @@ namespace GalacticShrine {
 
 			string ExtensionNormalisee = NormaliserExtension(ExtensionDeFichier);
 
-			return Extension.EssayerObtenirGroupe(NomDuGroupe, out Groupe GroupeTrouve)
+			return Extension.EssayerObtenirGroupe(NomDuGroupe, out Groupe? GroupeTrouve)
 				&& GroupeTrouve.Contient(ExtensionNormalisee);
 		}
 

@@ -6,7 +6,7 @@ Dépôt : `GSEVS-GalacticShrine`
 
 [English](README.md) · **Français**
 
-![.NET minimum 8](https://img.shields.io/badge/.NET-minimum%208-512BD4) ![Compilation 1.5.0.167](https://img.shields.io/badge/compilation-1.5.0.167-6f42c1) [![Contributeurs](https://img.shields.io/badge/all_contributors-1-orange)](#contributeurs)
+![.NET minimum 8](https://img.shields.io/badge/.NET-minimum%208-512BD4) ![Compilation 1.5.1.172](https://img.shields.io/badge/compilation-1.5.1.172-6f42c1) [![Contributeurs](https://img.shields.io/badge/all_contributors-1-orange)](#contributeurs)
 
 ## Présentation
 

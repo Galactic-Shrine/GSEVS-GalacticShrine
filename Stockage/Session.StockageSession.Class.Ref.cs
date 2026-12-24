@@ -257,7 +257,7 @@ namespace GalacticShrine.Stockage {
      *   [EN] The decrypted session data, or <c>null</c> if the file does not exist.
      * </returns>
      **/
-		public string Charger(string Cle) {
+		public string? Charger(string Cle) {
 			byte[] cleOctets = ObtenirCleDeChiffrement(Cle);
 
 			string cheminFichier = ObtenirLeCheminDuFichier();
@@ -316,7 +316,7 @@ namespace GalacticShrine.Stockage {
      *   [EN] The decrypted session data, or <c>null</c> if the file does not exist.
      * </returns>
      **/
-		public async Task<string> ChargerAsync(string Cle, CancellationToken JetonAnnulation = default) {
+		public async Task<string?> ChargerAsync(string Cle, CancellationToken JetonAnnulation = default) {
 			byte[] cleOctets = ObtenirCleDeChiffrement(Cle);
 
 			string cheminFichier = ObtenirLeCheminDuFichier();

@@ -44,7 +44,7 @@ namespace GalacticShrine {
      *   [EN] The file reference to write.
      * </param>
      **/
-		public static void Ecrire(this BinaryWriter Redacteur, FichierReference Fichier) {
+		public static void Ecrire(this BinaryWriter Redacteur, FichierReference? Fichier) {
 
 			ArgumentNullException.ThrowIfNull(Redacteur);
 			Redacteur.Write((Fichier == null) ? string.Empty : Fichier.NomComplet);
@@ -70,7 +70,7 @@ namespace GalacticShrine {
      *   [EN] Table mapping a file reference to a unique identifier.
      * </param>
      **/
-		public static void Ecrire(this BinaryWriter Redacteur, FichierReference Fichier, Dictionary<FichierReference, int> FichierAIdUnique) {
+		public static void Ecrire(this BinaryWriter Redacteur, FichierReference? Fichier, Dictionary<FichierReference, int> FichierAIdUnique) {
 
 			ArgumentNullException.ThrowIfNull(Redacteur);
 			ArgumentNullException.ThrowIfNull(FichierAIdUnique);
@@ -106,7 +106,7 @@ namespace GalacticShrine {
      *   [EN] New FichierReference object or null.
      * </returns>
      **/
-		public static FichierReference LireLaReferenceDuFichier(this BinaryReader Lecteur) {
+		public static FichierReference? LireLaReferenceDuFichier(this BinaryReader Lecteur) {
 
 			ArgumentNullException.ThrowIfNull(Lecteur);
 
@@ -130,11 +130,11 @@ namespace GalacticShrine {
      *   [EN] Table of unique file references.
      * </param>
      * <returns>
-     *   [FR] Nouvel objet FichierReference.
-     *   [EN] New FichierReference object.
+     *   [EN] File reference, or <c>null</c> for an absent reference.
+     *   [FR] Référence de fichier, ou <c>null</c> si elle est absente.
      * </returns>
      **/
-		public static FichierReference LireLaReferenceDuFichier(this BinaryReader Lecteur, List<FichierReference> FichierUnique) {
+		public static FichierReference? LireLaReferenceDuFichier(this BinaryReader Lecteur, List<FichierReference?> FichierUnique) {
 
 			ArgumentNullException.ThrowIfNull(Lecteur);
 			ArgumentNullException.ThrowIfNull(FichierUnique);
@@ -150,7 +150,7 @@ namespace GalacticShrine {
 			}
 			else {
 
-				FichierReference Resultat = Lecteur.LireLaReferenceDuFichier();
+				FichierReference? Resultat = Lecteur.LireLaReferenceDuFichier();
 				FichierUnique.Add(Resultat);
 				return Resultat;
 			}

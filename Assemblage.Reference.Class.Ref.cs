@@ -47,12 +47,12 @@ namespace GalacticShrine {
      *    Le nom de l'entreprise défini dans AssemblyCompanyAttribute, ou null si l'attribut n'est pas trouvé.
      * </returns>
      **/
-    public static string ObtenirL_Entreprise(Assembly assembly = null) {
+    public static string? ObtenirL_Entreprise(Assembly? assembly = null) {
       // Utiliser l'assembly actuel si aucun n'est spécifié
       assembly ??= Assembly.GetExecutingAssembly();
 
       // Récupérer l'attribut AssemblyCompanyAttribute
-      AssemblyCompanyAttribute companyAttribute = assembly.GetCustomAttribute<AssemblyCompanyAttribute>();
+      AssemblyCompanyAttribute? companyAttribute = assembly.GetCustomAttribute<AssemblyCompanyAttribute>();
 
       // Retourner la valeur de l'attribut ou null si non trouvé
       return companyAttribute?.Company;

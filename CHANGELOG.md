@@ -4,6 +4,13 @@
 
 ## Unreleased
 
+## [1.5.1] - 2026-12-24
+
+### Fixed
+
+- Correct nullable contracts and handle absent file/directory and storage references consistently.
+- Build 1.5.1.172.
+
 ## 2026-12-22 · Source update (1.5.0.167)
 
 Source update on GitHub: [c6a85f17c452](https://github.com/Galactic-Shrine/GSEVS-GalacticShrine/commit/c6a85f17c45235c6b493c0ba77430356eabce7ea). This is not a GitHub release.

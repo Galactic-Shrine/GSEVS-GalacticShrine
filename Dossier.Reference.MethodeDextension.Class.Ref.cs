@@ -62,7 +62,7 @@ namespace GalacticShrine {
      *   [EN] The directory reference to write.
      * </param>
      **/
-		public static void Ecrire(this BinaryWriter Redacteur, DossierReference Repertoire) {
+		public static void Ecrire(this BinaryWriter Redacteur, DossierReference? Repertoire) {
 
 			ArgumentNullException.ThrowIfNull(Redacteur);
 			Redacteur.Write((Repertoire == null) ? string.Empty : Repertoire.NomComplet);
