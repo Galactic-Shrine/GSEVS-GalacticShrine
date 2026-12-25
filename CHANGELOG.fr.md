@@ -4,6 +4,10 @@
 
 ## À venir
 
+### Tests
+
+- Corrige le test historique du thème pour accepter les valeurs prises en charge sous Linux et macOS ; DLL de production inchangée (build de tests 10).
+
 ## [1.5.1] - 2026-12-24
 
 ### Corrigé

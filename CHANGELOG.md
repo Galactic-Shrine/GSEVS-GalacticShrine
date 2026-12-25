@@ -4,6 +4,10 @@
 
 ## Unreleased
 
+### Tests
+
+- Correct the historical theme test to accept the supported Linux and macOS theme values; production DLL unchanged (test build 10).
+
 ## [1.5.1] - 2026-12-24
 
 ### Fixed

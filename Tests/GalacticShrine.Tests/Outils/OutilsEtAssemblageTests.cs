@@ -56,7 +56,7 @@ public sealed class OutilsEtAssemblageTests {
     Assert.True(Enum.IsDefined(typeof(WindowsTheme), themeAppId));
     Assert.True(Enum.IsDefined(typeof(WindowsTheme), themeSystemId));
 
-    if(!OS.EstWin) {
+    if(!OperatingSystem.IsWindows() && !OperatingSystem.IsLinux() && !OperatingSystem.IsMacOS()) {
       Assert.Equal(nameof(WindowsTheme.Inconnu), themeApp);
       Assert.Equal(nameof(WindowsTheme.Inconnu), themeSystem);
     }
